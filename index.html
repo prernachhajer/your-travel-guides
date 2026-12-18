@@ -1,69 +1,688 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Sri Lanka: Coast to the North</title>
-<meta name="claude:search" content="A flexible Sri Lanka travel guide in tabs: one connected route from Colombo through Madu Ganga, Galle or Unawatuna, Talpe, Koggala, Ahangama, Weligama, Mirissa and Hiriketiya to Ella, Nuwara Eliya, Sigiriya and Jaffna. Includes unusual experiences such as a turtle sanctuary, elephants, fireflies, Delft Island wild horses, rainforest and multi-day hiking, a seasons chart, transport tips and trip basics. Also a Sri Lanka itinerary or road trip planner.">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&amp;display=swap" rel="stylesheet">
+<!doctype html><html><head><meta charset=utf8><meta name="theme-color" content="#000000"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18h7a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h7"/></symbol>
+<symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z"/><path d="M19 16v4M17 18h4"/></symbol>
+<symbol id="i-cal" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M8 3v4M16 3v4"/></symbol>
+<symbol id="i-bus" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14M8 21l2-4M16 21l-2-4"/><circle cx="9" cy="14" r=".6"/><circle cx="15" cy="14" r=".6"/></symbol>
+<symbol id="i-list" viewBox="0 0 24 24"><path d="M10 6h10M10 12h10M10 18h10M4 6l1 1 2-2M4 12l1 1 2-2M4 18l1 1 2-2"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></symbol>
+<symbol id="i-back" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+</defs></svg>
+<title>Road notes</title>
+<meta name="claude:search" content="A personal travel guide hub with a landing page of destinations. Sri Lanka (December to March: south coast, hill country, Cultural Triangle and a little north) is open as a tabbed guide with a route timeline, an Unusual tab of wildlife and trail experiences, a seasons chart, transport tips and trip basics. Bangkok, Thailand, Nepal, Laos, Cambodia, Vietnam and Sri Lanka East are listed as coming soon. Dark by default with a Dark and Light switch; minimal, Apple-like design.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0a0a0b;--card:#141416;--line:#26262b;--txt:#f5f5f7;--mut:#a1a1a6;--dim:#6a6a70;--acc:#f4b26a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
-*,*::before,*::after{box-sizing:inherit}html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
-body{margin:0;background:var(--bg);color:var(--txt);font:400 15px/1.6 Poppins,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+/* Road notes. Apple's restraint (true black, hairlines, tight display type, glass bars) with CRED's tactility (raised surfaces, big confident type, pill controls). One accent. The memorable moment is the island route on the hero. */
+:root{
+  --display:"Manrope","Inter",-apple-system,"SF Pro Display","Segoe UI",sans-serif;
+  --sans:"Inter",-apple-system,"SF Pro Text","Segoe UI",Helvetica,Arial,sans-serif;
+  --bg:#000;--s1:#141416;--s2:#212124;--line:rgba(255,255,255,.1);--hi:rgba(255,255,255,.07);
+  --ink:#f5f5f7;--mut:#a1a1a6;--dim:#8e8e93;
+  --acc:#f0b86a;--acc-soft:rgba(240,184,106,.12);--acc-mid:rgba(240,184,106,.42);
+  --on-ink:#000;--glass:rgba(0,0,0,.7);--shadow:0 0 0 transparent;
+  --r-hero:32px;--r-card:24px;--r-in:16px;
+  color-scheme:dark;
+}
+:root[data-theme="light"]{
+  --bg:#f5f5f7;--s1:#fff;--s2:#f0f0f2;--line:rgba(0,0,0,.1);--hi:rgba(255,255,255,0);
+  --ink:#1d1d1f;--mut:#5f5f66;--dim:#76767d;
+  --acc:#a8600b;--acc-soft:rgba(168,96,11,.09);--acc-mid:rgba(168,96,11,.4);
+  --on-ink:#fff;--glass:rgba(245,245,247,.74);
+  --shadow:0 1px 2px rgba(0,0,0,.04),0 12px 28px -16px rgba(0,0,0,.18);
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 76px)}
+body{background:var(--bg);color:var(--ink);font:400 15px/1.55 var(--sans);-webkit-font-smoothing:antialiased;min-width:0;transition:background-color .25s,color .25s}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
-.w{max-width:820px;margin:0 auto;padding:0 20px}
-small{display:block;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);font-weight:500}
-h1,h2,h3{margin:0;letter-spacing:-.02em}h3{font-weight:500}
-.hero{min-height:78vh;min-height:78svh;display:flex;padding:40px 0 64px;background:radial-gradient(ellipse 70% 60% at 85% 45%,rgba(224,96,46,.22),transparent 70%)}.hero .w{display:flex;flex-direction:column;justify-content:space-between;width:100%}.hb{margin-top:72px}.fa{margin:30px 0 0;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--acc)}
-.top{display:flex;justify-content:space-between;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--dim)}.top span:first-child{color:var(--acc)}
-h1{font-size:clamp(52px,14vw,104px);font-weight:700;line-height:.95;margin:0 0 28px;letter-spacing:-.04em}h1 em{font-style:normal;color:var(--acc)}
-.gl{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}.gl div{border-top:1px solid var(--line);padding-top:10px;font-size:13px}.gl b{display:block;font-weight:500;font-size:15px;margin-top:3px}.gl span{color:var(--mut);font-size:12px}
-.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:rgba(10,10,11,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.tabs .w{padding:10px 20px}.seg{display:grid;grid-template-columns:repeat(5,1fr);gap:2px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:4px}
-.tabs button{font:500 12px Poppins,sans-serif;color:var(--mut);background:none;border:0;border-radius:12px;padding:11px 2px;cursor:pointer;white-space:nowrap}.tabs button[aria-selected=true]{color:var(--bg);background:var(--acc)}
-.tp{display:none;padding:34px 0 80px}.tp.on{display:block}
-.lead{color:var(--mut);margin:0 0 24px;font-weight:300}
-.ux{border-top:3px solid var(--rc)}.ux h3{font-size:20px;font-weight:700;margin:8px 0 4px}.ux .tag{color:var(--rc)}.hk{margin:0 0 12px;color:var(--txt);font-size:14px}.ux dl{margin:0}.ux dl div{border-top:1px solid var(--line);padding:9px 0}.ux dt{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);font-weight:500}.ux dd{margin:2px 0 0;font-size:13px;color:var(--mut)}.uxg{display:grid;grid-template-columns:1fr 1fr;gap:12px}.mapwrap{display:grid;grid-template-columns:minmax(0,330px) 1fr;gap:40px;align-items:start}.mp svg{width:100%;height:auto}.rc{display:grid;grid-template-columns:14px 1fr;gap:12px;padding:16px 0;border-top:1px solid var(--line)}.rc>i{width:10px;height:10px;border-radius:50%;background:var(--rc);margin-top:9px}.rh{display:flex;justify-content:space-between;align-items:baseline}.rh b{font-size:18px;font-weight:700;color:var(--rc)}.rh span{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}.rc p{margin:3px 0 0;font-size:14px;color:var(--mut)}.rc small{margin-top:6px;color:var(--rc)}.rc .pl{font-size:12px;color:var(--txt)}.top2{display:grid;grid-template-columns:200px 1fr;gap:28px;align-items:start;margin-bottom:28px}.top2 svg{width:100%;height:auto}.top2 p{margin:0 0 10px;color:var(--mut);font-size:14px}
-.land{fill:var(--card);stroke:#303036;stroke-linejoin:round}.glow{fill:none;stroke:var(--acc);stroke-opacity:.12;stroke-width:9;stroke-linecap:round;stroke-linejoin:round}.rt{fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.dash{stroke:var(--acc);stroke-dasharray:2 3}
-svg circle{fill:var(--bg);stroke-width:1.5}svg circle.s{fill:var(--acc);stroke:none}svg text{font:500 10px Poppins,sans-serif;text-anchor:middle}
-.btn{font:500 12px Poppins,sans-serif;color:var(--acc);background:none;border:1px solid #4a3720;border-radius:99px;padding:7px 14px;cursor:pointer}
-.nd{display:grid;grid-template-columns:28px 1fr;gap:14px;position:relative;padding-bottom:6px}
-.nd::before{content:"";position:absolute;left:13px;top:22px;bottom:-14px;width:2px;background:var(--rc);opacity:.5}
-.dot{width:12px;height:12px;border-radius:50%;margin:6px 8px;background:var(--bg);border:2px solid var(--rc);font:normal 500 10px/1 Poppins,sans-serif;color:var(--bg);display:grid;place-items:center;position:relative;z-index:1}
-.stay .dot{width:28px;height:28px;margin:0;background:var(--rc)}.opt .dot{border-style:dashed;border-color:var(--dim)}.nd .dot:empty{}
-.bd{padding-bottom:18px}.stay .bd{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 18px 14px;margin-bottom:10px}
-.hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px}.hd h3{font-size:17px}.stay h3{font-size:21px;font-weight:700}.bg{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);font-weight:500;white-space:nowrap}
-.bd p{margin:2px 0 0;color:var(--mut);font-size:14px}
-.chs{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.ch{font-size:11px;padding:3px 10px;border:1px solid var(--line);border-radius:99px;color:var(--txt)}
-.lk{margin:-2px 0 8px 42px;font-size:12px;color:var(--dim);letter-spacing:.02em}
-details{margin-top:10px}summary{display:inline-block;cursor:pointer;font-size:12px;font-weight:500;color:var(--rc,var(--acc));list-style:none;border:1px solid var(--line);border-radius:99px;padding:6px 14px}summary:hover{border-color:var(--rc,var(--acc))}summary::-webkit-details-marker{display:none}summary::after{content:" +"}details[open] summary::after{content:" −"}
-details p,details li{font-size:13px;color:var(--mut)}details ul{margin:8px 0 0;padding-left:18px}details li{margin:4px 0}details b{color:var(--txt);font-weight:500}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:8px}.two>div{border-top:1px solid var(--line);padding-top:8px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
-.fork{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:6px 0 0 42px}.fork h3{font-size:19px;font-weight:700;margin:4px 0 6px}.fork p{margin:0 0 8px;font-size:13px;color:var(--mut)}.fork .w{color:var(--acc)}
-.hm{width:100%;border-collapse:separate;border-spacing:3px;font-size:12px}.hm th{text-align:left;font-weight:500;padding-right:8px;white-space:nowrap;font-size:12px}.hm td{text-align:center;border-radius:6px;height:24px;padding:0}.hm td b{font-size:10px;font-weight:500}.hm td small{letter-spacing:0;font-size:10px;text-align:center}
-.hm .b{background:var(--acc);color:var(--bg)}.hm .o{background:#8a6736}.hm .w{background:var(--card);color:var(--dim)}
-.lgd{display:flex;gap:16px;font-size:12px;color:var(--mut);margin:12px 0 22px;flex-wrap:wrap}.lgd i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px}
-.call{background:#1b1610;border:1px solid #4a3720;border-radius:18px;padding:18px 20px;margin-bottom:12px}.call h3{font-size:16px;margin-bottom:6px}.call p{margin:0 0 6px;font-size:14px;color:var(--mut)}.call p:last-child{margin:0}
-.tr{display:grid;grid-template-columns:110px 1fr 1fr;gap:18px;margin-bottom:10px}.tr h3{font-size:18px;font-weight:700}.tr p{margin:0;font-size:13px;color:var(--mut)}.tr small{margin-bottom:2px}.tag{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);font-weight:500}
-table.tt{width:100%;border-collapse:collapse;font-size:13px}.tt th{text-align:left;font-size:10px;letter-spacing:.16em;text-transform:uppercase;padding-bottom:10px;color:var(--mut)}.tt th:first-child{color:var(--acc)}.tt td{border-top:1px solid var(--line);padding:10px 12px 10px 0}.tt td+td{color:var(--mut)}
-h2{font-size:clamp(28px,6vw,40px);font-weight:700;margin:30px 0 14px}h2:first-child{margin-top:0}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.grid h3{font-size:16px;margin-bottom:8px}.grid ul{margin:0;padding-left:18px;font-size:13px;color:var(--mut)}.grid li{margin:5px 0}
-@media(max-width:640px){.mapwrap,.two,.fork,.grid,.uxg{grid-template-columns:1fr}.mp svg{max-width:340px;margin:0 auto;display:block}.top2 svg{max-width:210px}.fork{margin-left:0}.tr{grid-template-columns:1fr;gap:8px}.gl{grid-template-columns:1fr}.lk{margin-left:42px}}
-</style></head><body>
-<header class="hero"><div class="w"><div class="top"><span>A flexible journey</span><span>Sri Lanka</span></div><div class="hb"><h1>Coast<br>to the<br><em>North.</em></h1><p class="lead" style="max-width:400px">South beaches, tea country, ancient rock fortresses and the far north. Pick a base, stay a few nights, then move on.</p><p class="fa">Dec–Mar · 12+ nights · Colombo to Jaffna</p></div></div></header>
-<nav class="tabs" role="tablist"><div class="w"><div class="seg"><button role="tab" data-t="route">Route</button><button role="tab" data-t="unusual">Unusual</button><button role="tab" data-t="seasons">Seasons</button><button role="tab" data-t="transport">Transport</button><button role="tab" data-t="plan">Plan</button></div></div></nav>
-<main class="w">
-<section class="tp" id="route"><div class="mapwrap"><div class="mp"><svg viewBox="0 0 317 548" role="img" aria-label="Schematic route map"><polygon points="58.9,29.5 97.5,25.6 125.8,62.0 158.0,88.0 173.4,98.4 200.5,153.0 226.2,189.4 241.7,218.0 267.4,270.0 286.7,299.9 297.0,354.5 303.4,410.4 276.4,465.0 241.7,504.0 212.1,507.9 164.4,527.4 143.8,533.9 123.3,527.4 96.2,519.6 67.9,465.0 49.9,402.6 46.0,367.5 42.2,322.0 31.9,259.6 42.2,205.0 55.0,140.0 61.5,94.5 74.3,55.5" class="land"/><polyline points="49.9,402.6 96.2,519.6 127.1,530.0 156.7,527.4 233.9,487.1 203.1,410.4 167.0,397.4 165.7,268.7 69.2,47.7" class="glow"/><polyline points="49.9,402.6 96.2,519.6 127.1,530.0 156.7,527.4 233.9,487.1" class="rt" style="stroke:#F4B26A"/><polyline points="233.9,487.1 203.1,410.4 167.0,397.4" class="rt" style="stroke:#6FCF97"/><polyline points="167.0,397.4 165.7,268.7" class="rt" style="stroke:#C58BF2"/><polyline points="165.7,268.7 69.2,47.7" class="rt" style="stroke:#6FB1FC"/><line x1="69.2" y1="47.7" x2="28.0" y2="65.9" class="dash" style="stroke:#6FB1FC"/><circle cx="28.0" cy="65.9" r="3" class="s" style="fill:#6FB1FC"/><circle cx="49.9" cy="402.6" r="10" style="stroke:#F4B26A"/><text x="49.9" y="406.1" style="fill:#F4B26A">C</text><circle cx="96.2" cy="519.6" r="10" style="stroke:#F4B26A"/><text x="96.2" y="523.1" style="fill:#F4B26A">1</text><circle cx="127.1" cy="530.0" r="10" style="stroke:#F4B26A"/><text x="127.1" y="533.5" style="fill:#F4B26A">2</text><circle cx="156.7" cy="527.4" r="10" style="stroke:#F4B26A"/><text x="156.7" y="530.9" style="fill:#F4B26A">3</text><circle cx="233.9" cy="487.1" r="3" class="s"/><circle cx="203.1" cy="410.4" r="10" style="stroke:#6FCF97"/><text x="203.1" y="413.9" style="fill:#6FCF97">4</text><circle cx="167.0" cy="397.4" r="10" style="stroke:#6FCF97"/><text x="167.0" y="400.9" style="fill:#6FCF97">5</text><circle cx="165.7" cy="268.7" r="10" style="stroke:#C58BF2"/><text x="165.7" y="272.2" style="fill:#C58BF2">6</text><circle cx="69.2" cy="47.7" r="10" style="stroke:#6FB1FC"/><text x="69.2" y="51.2" style="fill:#6FB1FC">7</text></svg></div><div class="rg"><div class="rc" style="--rc:#F4B26A"><i></i><div><div class="rh"><b>Coast</b><span>Stays 1–3</span></div><p>Surf, whales, turtles and café days.</p><small>Best Dec–Mar</small><p class="pl">Colombo · Madu Ganga · Galle or Unawatuna · Mirissa · Hiriketiya</p></div></div><div class="rc" style="--rc:#6FCF97"><i></i><div><div class="rh"><b>Hills</b><span>Stays 4–5</span></div><p>Tea country, big hikes, bridges and waterfalls.</p><small>Best Dec–Mar</small><p class="pl">Ella · Nuwara Eliya · Bomburu Ella</p></div></div><div class="rc" style="--rc:#C58BF2"><i></i><div><div class="rh"><b>Cultural Triangle</b><span>Stay 6</span></div><p>Ancient rock fortress, cave temple and village rides.</p><small>Good most of the year</small><p class="pl">Sigiriya · Dambulla</p></div></div><div class="rc" style="--rc:#6FB1FC"><i></i><div><div class="rh"><b>The North</b><span>Optional</span></div><p>Forts, temples, wild horses and a ferry out.</p><small>Best Apr–Sep</small><p class="pl">Jaffna · Delft Island</p></div></div></div></div><p class="lead" style="margin:28px 0 26px;font-size:14px">One line, south to north. Numbers on the map match the stays below. Tap Details on any stop for the long version.</p><div class="nd stop" style="--rc:#F4B26A"><i class="dot">C</i><div class="bd"><div class="hd"><h3>Colombo</h3><span class=bg>Start</span></div><p>Arrive, then head south by expressway.</p></div></div><div class="lk">About 80–85 km to Balapitiya · 1.5–2 h by expressway</div><div class="nd stop" style="--rc:#F4B26A"><i class="dot"></i><div class="bd"><div class="hd"><h3>Madu Ganga, Balapitiya</h3></div><p>Mangrove boat safari, about 1.5–2 hours.</p><div class="chs"><span class="ch">Island temple</span><span class="ch">Cinnamon island</span><span class="ch">Fish spa</span><span class="ch">Go at dawn</span></div><details><summary>Details</summary><p>A Ramsar-listed estuary with over 60 small islands and a rich mix of birds and wildlife. Dawn gives cooler air and the most activity. Operators cluster near the Balapitiya bridge on the A2 road.</p></details></div></div><div class="nd opt" style="--rc:#F4B26A"><i class="dot"></i><div class="bd"><div class="hd"><h3>Hikkaduwa (optional)</h3></div><p>Beach, cafés and a good place to pick up a scooter.</p><div class="chs"><span class="ch">Beach</span><span class="ch">Cafés</span><span class="ch">Scooter hire</span></div></div></div><div class="nd opt" style="--rc:#F4B26A"><i class="dot"></i><div class="bd"><div class="hd"><h3>BlueWave Sea Turtle Sanctuary</h3></div><p>Turtle sanctuary in Hikkaduwa. Get hands-on with eggs and hatchlings.</p><div class="chs"><span class="ch">Hands-on</span><span class="ch">Hatchlings</span></div><details><summary>Details</summary><p>You can spend a couple of days helping: placing eggs in the hatching area, seeing newborn turtles, and helping to feed and clean them. More turtle ideas in the Unusual tab.</p></details></div></div><div class="lk">Balapitiya to Galle is about 45 km · 45–60 min</div><div class="nd stay" style="--rc:#F4B26A"><i class="dot">1</i><div class="bd"><div class="hd"><h3>Your south coast base</h3><span class=bg>2+ nights</span></div><p>Pick one home and day-trip from it. Two nights at least.</p><div class="chs"><span class="ch">Unawatuna</span><span class="ch">Galle</span></div><details><summary>Details</summary><div class="two"><div><b>Unawatuna · jungle vibe</b><p>Forest-backed bay with Jungle Beach nearby. Slow mornings and beach hopping.</p></div><div><b>Galle · city vibe</b><p>Fort lanes, shops, cafés and the old town. Best walked in the late afternoon.</p></div></div></details></div></div><div class="lk">Then east along the coast road, one beach at a time</div><div class="nd stop" style="--rc:#F4B26A"><i class="dot"></i><div class="bd"><div class="hd"><h3>Talpe</h3></div><p>Quiet beach with a natural rock pool.</p><div class="chs"><span class="ch">Dolphin and turtle boats</span></div><details><summary>Details</summary><p>Calm and tranquil, just outside Galle. A slower morning away from the Unawatuna crowds.</p></details></div></div><div class="nd stop" style="--rc:#F4B26A"><i class="dot"></i><div class="bd"><div class="hd"><h3>Koggala · beach and lagoon</h3></div><p>Rarely crowded beach, about 15 km east of Galle.</p><div class="chs"><span class="ch">Kayak</span><span class="ch">Birdwatching</span><span class="ch">Stilt fishermen</span></div><details><summary>Details</summary><p>Koggala Lake sits just behind the beach. Kayak under the mangroves, or take a boat to islands with a cinnamon plantation, a temple and a bird sanctuary. Stilt fishermen work the coast between Koggala and Ahangama.</p></details></div></div><div class="nd stop" style="--rc:#F4B26A"><i class="dot"></i><div class="bd"><div class="hd"><h3>Ahangama &amp; Midigama</h3></div><p>Surf and café capital.</p><div class="chs"><span class="ch">Reef breaks</span><span class="ch">Brunch</span></div><details><summary>Details</summary><p>Reef breaks suit intermediate and advanced surfers. Bohemian cafés and sundowner bars. Kip Café is a popular brunch stop.</p></details></div></div><div class="nd stop" style="--rc:#F4B26A"><i class="dot"></i><div class="bd"><div class="hd"><h3>Weligama</h3></div><p>The bay to learn surfing.</p><div class="chs"><span class="ch">Beginner waves</span><span class="ch">Surf schools</span></div><details><summary>Details</summary><p>Gentle sandy-bottom break, mostly 1–4 ft, with dozens of surf schools and board hire. Coffee at Nomad Café, sunset DJs at Ceylon Sliders.</p></details></div></div><div class="nd stay" style="--rc:#F4B26A"><i class="dot">2</i><div class="bd"><div class="hd"><h3>Mirissa</h3><span class=bg>2 nights</span></div><p>Sunsets, whales and rock pools.</p><div class="chs"><span class="ch">Coconut Tree Hill</span><span class="ch">Parrot Rock</span><span class="ch">Whales Nov–Apr</span><span class="ch">Secret Beach</span></div><details><summary>Details</summary><ul><li><b>Coconut Tree Hill:</b> free. Sunrise, or 30–45 min before sunset. Stay on the paths, it borders private land.</li><li><b>Parrot Rock:</b> wade across at low tide, short climb. Sunrise or sunset.</li><li><b>Whale watching:</b> boats leave the harbour around 06:30 for 3–4 hours. Blue whales most consistent Jan–Mar. Never guaranteed.</li><li><b>Turtles:</b> snorkel tours run from Mirissa.</li><li><b>Secret Beach:</b> 10–15 min walk from southern Mirissa. Rock pool, beach bar, sunset party mood. Skip the walk at midday.</li><li><b>Mirissa Point:</b> surf for intermediate and advanced. Sharp coral, wear reef booties.</li><li><b>After dark:</b> you may see fireflies by the roadside. It varies, so ask your host. More in the Unusual tab.</li></ul></details></div></div><div class="lk">8–10 km east to Madiha, on the way to Hiriketiya</div><div class="nd stop" style="--rc:#F4B26A"><i class="dot"></i><div class="bd"><div class="hd"><h3>Doctor’s House, Madiha</h3></div><p>200-year-old former Dutch and Ayurvedic hospital, now a beachside café-bar.</p><div class="chs"><span class="ch">Italian</span><span class="ch">Vegan options</span><span class="ch">Afternoon party</span></div><details><summary>Details</summary><p>Wine and beer, vegan and gluten-free options, surf-party mood in the afternoon. Listed hours 7:30 am to 10:30 pm. Confirm before you go.</p></details></div></div><div class="nd stay" style="--rc:#F4B26A"><i class="dot">3</i><div class="bd"><div class="hd"><h3>Hiriketiya</h3><span class=bg>2 nights</span></div><p>The surf bay. Swim, surf, café-hop.</p><div class="chs"><span class="ch">Surf</span><span class="ch">Crowded, go early</span></div><details><summary>Details</summary><p>Use it as a base for the neighbouring beaches by scooter or tuk-tuk.</p></details></div></div><div class="nd opt" style="--rc:#F4B26A"><i class="dot"></i><div class="bd"><div class="hd"><h3>Tangalle (optional)</h3></div><p>A night on a quiet stretch of beach before Yala.</p><div class="chs"><span class="ch">Quiet</span></div></div></div><div class="lk">Detour inland toward Yala, then up to Ella</div><div class="nd opt" style="--rc:#F4B26A"><i class="dot"></i><div class="bd"><div class="hd"><h3>Elephant road</h3><span class=bg>Detour</span></div><p>Wild elephants sometimes stand on the Yala-side roads.</p><div class="chs"><span class="ch">Safari optional</span><span class="ch">Keep your distance</span></div><details><summary>Details</summary><p>Never crowd them, and treat any sighting as a bonus. One rider saw two on this stretch. Sightings are never guaranteed.</p></details></div></div><div class="nd stay" style="--rc:#6FCF97"><i class="dot">4</i><div class="bd"><div class="hd"><h3>Ella</h3><span class=bg>2–3 nights</span></div><p>Hikes, bridges and waterfalls.</p><div class="chs"><span class="ch">Ella Rock</span><span class="ch">Little Adam’s Peak</span><span class="ch">Nine Arch Bridge</span><span class="ch">Ravana Falls</span></div><details><summary>Details</summary><p>Also a Buddhist monastery. Easy to stay longer than you planned.</p></details></div></div><div class="lk">Scenic train or scooter through tea country · pack rain gear, expect mist</div><div class="nd stay" style="--rc:#6FCF97"><i class="dot">5</i><div class="bd"><div class="hd"><h3>Nuwara Eliya</h3><span class=bg>1–2 nights</span></div><p>Tea plantations, lake and waterfalls.</p><div class="chs"><span class="ch">Lover’s Leap</span><span class="ch">Bomburu Ella</span><span class="ch">Gregory Lake</span><span class="ch">Tea gardens</span></div><details><summary>Details</summary><p><b>Bomburu Ella:</b> Sri Lanka’s widest waterfall, a spread of cascades in the Sita Eliya Kandapola forest reserve. About 30–40 min from Nuwara Eliya by tuk-tuk, scooter or car, then a short walk of roughly 1.3–2 km from the car park. Lovely in the rainy season (Oct–Jan). From Ella it’s 1.5–2 h.</p><p><b>Side trip, Sri Pada (Adam’s Peak):</b> overnight pilgrimage hike to catch sunrise. Start from Nallathanniya (Hatton and Maskeliya side). Allow several hours each way plus 1–2 days with recovery. Expect a queue near the final stairs: one traveller waited about four hours. Don’t pair it with a long transfer day.</p><p><b>Side trip, Sinharaja rainforest:</b> guided trek with waterfalls and lizards. Expect leeches.</p></details></div></div><div class="lk">Long transfer, via Kandy · start early</div><div class="nd stay" style="--rc:#C58BF2"><i class="dot">6</i><div class="bd"><div class="hd"><h3>Sigiriya &amp; Dambulla</h3><span class=bg>3+ nights</span></div><p>Rock fortress and cave temple.</p><div class="chs"><span class="ch">Sigiriya Rock</span><span class="ch">Pidurangala sunrise</span><span class="ch">Dambulla Caves</span></div><details><summary>Details</summary><p>Stay in Sigiriya and explore Dambulla from there. Pidurangala at sunrise gives the best view of Lion Rock.</p></details></div></div><div class="lk">Choose your ending</div><div class="fork"><div class="card"><small>Go north</small><h3>Jaffna &amp; Delft Island</h3><p>Jaffna Fort, Nallur Temple, local markets. Then the local boat to Delft: wild horses, coral-stone walls, fort ruins, baobab trees, huts to sleep in.</p><p class="w">The north is wet roughly Nov–Feb. Best Apr–Sep.</p><details><summary>Leaving from Jaffna</summary><p><b>Ferry:</b> Kankesanthurai to Nagapattinam, Tamil Nadu. Check sailing dates, fares, baggage rules and weather cancellations first.</p><p><b>Colombo:</b> train or bus, most of a day. Stay overnight before an international flight.</p></details></div><div class="card"><small>Head home</small><h3>Back to Colombo</h3><p>Straight from Sigiriya. The sensible choice in Dec–Feb, when the north is wet.</p></div></div></section>
-<section class="tp" id="unusual"><h2>Unusual places.</h2><p class="lead">Six experiences with a different angle. Each one slots into the route.</p><div class="uxg"><div class="card ux" style="--rc:#6FCF97"><span class="tag">Wild, on the road or in the park</span><h3>Elephants</h3><p class="hk">See them wild, never on a chain.</p><dl><div><dt>Where</dt><dd>Yala-side roads on the way to Ella, Udawalawe, and Minneriya and Kaudulla in the Cultural Triangle.</dd></div><div><dt>When</dt><dd>Minneriya’s big dry-season gathering runs roughly May–Sep, about 200 elephants a day. For Dec–Mar, try Udawalawe or the Yala road.</dd></div><div><dt>Good to know</dt><dd>Keep your distance, never feed or crowd them, and skip rides and bathing experiences. Sightings are never guaranteed.</dd></div></dl></div><div class="card ux" style="--rc:#F4B26A"><span class="tag">Hikkaduwa and Mirissa</span><h3>Turtles</h3><p class="hk">Help out, don’t just watch.</p><dl><div><dt>Where</dt><dd>BlueWave Sea Turtle Sanctuary in Hikkaduwa. Snorkel tours with wild turtles run from Mirissa.</dd></div><div><dt>What</dt><dd>Place eggs in the hatching area, see newborns, feed and clean the turtles. A couple of days is possible.</dd></div><div><dt>Good to know</dt><dd>Choose places that rescue and release. Don’t touch or hold turtles in the sea.</dd></div></dl></div><div class="card ux" style="--rc:#F4B26A"><span class="tag">After dark, near the coast</span><h3>Fireflies</h3><p class="hk">Hundreds, sometimes just by the roadside.</p><dl><div><dt>Where</dt><dd>Around Mirissa after sunset, on night river safaris, and on firefly tours at Minneriya.</dd></div><div><dt>When</dt><dd>It varies with season and weather. Fireflies need moisture, so damp evenings help. Ask your host.</dd></div><div><dt>Good to know</dt><dd>Switch off torches and phone lights, and don’t use flash. Bright light disrupts them.</dd></div></dl></div><div class="card ux" style="--rc:#6FB1FC"><span class="tag">Delft Island, built from coral</span><h3>Wild horses</h3><p class="hk">An island of coral-stone walls and wild horses.</p><dl><div><dt>Where</dt><dd>Delft (Neduntheevu), by local boat from Jaffna’s side. Stay in a small hut.</dd></div><div><dt>See</dt><dd>Wild horses, coral-stone walls, old fort ruins, baobab and banyan trees, a shore strewn with shells and coral.</dd></div><div><dt>When</dt><dd>The north is wet around Nov–Feb. Best Apr–Sep.</dd></div></dl></div><div class="card ux" style="--rc:#6FCF97"><span class="tag">Camp and walk for days</span><h3>Multi-day hiking</h3><p class="hk">Walk the hill country, and sleep out.</p><dl><div><dt>Pekoe Trail</dt><dd>About 300 km in 22 stages from near Kandy toward Nuwara Eliya, through tea estates, villages and near Horton Plains. Stage 16, Demodara to Ella, is a short, popular one.</dd></div><div><dt>Knuckles Range</dt><dd>Guides are mandatory. Most go on two-day camping treks from Kandy through forest, villages and paddy terraces.</dd></div><div><dt>Horton Plains</dt><dd>The World’s End loop is about 9.5 km, roughly 3 hours, and you can walk it without a guide. There’s no public transport, so arrange a drop-off. Camping inside the park is offered on guided Pekoe Trail trips.</dd></div><div><dt>Good to know</dt><dd>Camping rules and permits vary. Book through a guide or agency. The hills are best Dec–Mar.</dd></div></dl></div><div class="card ux" style="--rc:#F4B26A"><span class="tag">Sinharaja, a UNESCO site</span><h3>Rainforest</h3><p class="hk">The last big stretch of undisturbed rainforest.</p><dl><div><dt>Where</dt><dd>Sinharaja Forest Reserve, about 150 km (3–4 h) from Colombo, reached from the south coast or on the way inland. A guide is needed.</dd></div><div><dt>See</dt><dd>Endemic birds (all 20 rainforest endemics live here), lizards and waterfalls. Bird waves peak around Aug–Sep.</dd></div><div><dt>Good to know</dt><dd>Wettest part of the island, so expect showers and leeches. Mar–Apr and Oct–Nov bring moderate rain.</dd></div></dl></div></div></section>
-<section class="tp" id="seasons"><h2>When to go.</h2><p class="lead">Two monsoons split the island, so the right month depends on where you’re going. Dec–Mar suits the south coast and the hills.</p><table class=hm><tr><th></th><td><small>J</small></td><td><small>F</small></td><td><small>M</small></td><td><small>A</small></td><td><small>M</small></td><td><small>J</small></td><td><small>J</small></td><td><small>A</small></td><td><small>S</small></td><td><small>O</small></td><td><small>N</small></td><td><small>D</small></td></tr><tr><th>South coast</th><td class="b"></td><td class="b"></td><td class="b"></td><td class="o"></td><td class="w"></td><td class="w"></td><td class="w"></td><td class="w"></td><td class="w"></td><td class="o"></td><td class="o"></td><td class="b"></td></tr><tr><th>Hill country</th><td class="b"></td><td class="b"></td><td class="b"></td><td class="o"></td><td class="w"></td><td class="w"></td><td class="w"></td><td class="w"></td><td class="o"></td><td class="o"></td><td class="o"></td><td class="b"></td></tr><tr><th>Sigiriya</th><td class="b"></td><td class="b"></td><td class="o"></td><td class="b"></td><td class="o"></td><td class="o"></td><td class="o"></td><td class="o"></td><td class="b"></td><td class="b"></td><td class="w"></td><td class="o"></td></tr><tr><th>Jaffna &amp; north</th><td class="w"></td><td class="w"></td><td class="o"></td><td class="b"></td><td class="b"></td><td class="b"></td><td class="b"></td><td class="b"></td><td class="b"></td><td class="o"></td><td class="w"></td><td class="w"></td></tr><tr><th>Whales, Mirissa</th><td class="b"></td><td class="b"></td><td class="b"></td><td class="b"></td><td class="w"></td><td class="w"></td><td class="w"></td><td class="w"></td><td class="w"></td><td class="w"></td><td class="o"></td><td class="b"></td></tr></table>
-<div class="lgd"><span><i style="background:var(--acc)"></i>Best</span><span><i style="background:#8a6736"></i>Mixed or shoulder</span><span><i style="background:var(--card);border:1px solid var(--line)"></i>Wet or off-season</span></div>
-<div class="call"><h3>Travelling Dec–Mar?</h3><p>South coast and hills are at their best, and so are the whale boats from Mirissa. It’s also high season: busier and pricier, and Christmas needs booking ahead.</p><p>The north (Jaffna, Delft) is wet around Nov–Feb. Either end in Colombo after Sigiriya, or save the north for Apr–Sep.</p></div>
-<div class="call"><h3>November and April</h3><p>Nov is unsettled between monsoons, though whale season has started. By April the south shows signs of the rain, but whales are still around.</p></div>
-<p style="font-size:12px;color:var(--dim)">A rough guide from travel sources. Weather shifts year to year, so check closer to your dates.</p></section>
-<section class="tp" id="transport"><h2>Getting around.</h2><p class="lead">Scooter where freedom matters, trains where the scenery matters, buses to save money, tuk-tuks for short transfers.</p><div class="card tr"><div><h3>Scooter</h3><span class="tag">Freedom</span></div><p><small>Best for</small>Beaches, villages, viewpoints, no timetable. Best on the south coast.</p><p><small>Watch out</small>Long rides tire you. Weather, traffic, luggage, licence.</p></div><div class="card tr"><div><h3>Train</h3><span class="tag">Scenery</span></div><p><small>Best for</small>Most comfortable way to see the hills.</p><p><small>Watch out</small>Reserved seats sell out. Delays break connections.</p></div><div class="card tr"><div><h3>Bus</h3><span class="tag">Budget</span></div><p><small>Best for</small>Cheap, frequent on popular intercity routes.</p><p><small>Watch out</small>Crowded, hot, slow with big luggage.</p></div><div class="card tr"><div><h3>Tuk-tuk</h3><span class="tag">Short hops</span></div><p><small>Best for</small>Stations, short rides, places with no bus.</p><p><small>Watch out</small>Pricey for long, touristy routes. Agree the fare or check the app.</p></div><div class="card tr"><div><h3>Car</h3><span class="tag">Comfort</span></div><p><small>Best for</small>Long transfers and many stops.</p><p><small>Watch out</small>Most expensive.</p></div>
-<h2 style="font-size:24px">Train tickets</h2><div class="card"><table class="tt"><tr><th>Reserved</th><th>Unreserved</th></tr><tr><td>Book ahead</td><td>More flexible</td></tr><tr><td>Guaranteed seat on that service</td><td>No guaranteed seat</td></tr><tr><td>Popular routes sell out</td><td>Can be extremely crowded</td></tr><tr><td>Better for long journeys</td><td>Be ready to stand</td></tr></table></div></section>
-<section class="tp" id="plan"><h2>Before you go.</h2><div class="grid"><div class="card"><h3>Book early</h3><ul><li>Reserved train seats on popular routes</li><li>Whale-watching boats</li><li>Everything around Christmas</li><li>Ferry: check dates, fares and baggage rules</li></ul></div><div class="card"><h3>Scooter</h3><ul><li>Check current licence rules, carry your documents</li><li>Helmet, every ride</li><li>Keep it for the south coast and short hops</li><li>Plan around weather, traffic and luggage</li></ul></div><div class="card"><h3>Long days</h3><ul><li>Nuwara Eliya to Sigiriya</li><li>Sigiriya to Jaffna</li><li>Start early, keep a spare day in Jaffna</li></ul></div><div class="card"><h3>Eat this</h3><ul><li>Veg kothu</li><li>Hoppers with dal or curry</li><li>Veg, cheese or chocolate rotis</li><li>Coconut pancakes</li><li>Mango curry (a favourite)</li></ul></div></div></section>
-</main>
+h1,h2,h3,p,ul,dl{margin:0}
+h1,h2,h3{font-family:var(--display)}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:8px}
+.w{max-width:780px;margin:0 auto;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
+.lb{font-size:12.5px;font-weight:500;color:var(--dim)}
+svg.i{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* Surfaces: raised, with a faint top highlight in dark */
+.feat,.list,.card,.idx,.xp,.call,.stay .bd,.seg{background:var(--s1);border:1px solid var(--line);box-shadow:inset 0 1px 0 var(--hi),var(--shadow)}
+
+/* Appearance switch */
+.theme{display:inline-flex;gap:2px;padding:3px;background:var(--s1);border:1px solid var(--line);border-radius:99px}
+.theme button{display:flex;align-items:center;gap:6px;border:0;background:none;color:var(--mut);font:500 12.5px var(--sans);padding:7px 12px 7px 10px;border-radius:99px;cursor:pointer;transition:background-color .2s,color .2s}
+.theme button svg.i{width:15px;height:15px}
+.theme button[aria-pressed=true]{background:var(--ink);color:var(--on-ink)}
+.theme button:not([aria-pressed=true]):hover{color:var(--ink)}
+
+/* Landing */
+.brand{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:20px}
+.logo{display:flex;align-items:center;gap:10px;font:700 16px var(--display);letter-spacing:-.02em}
+.logo svg{width:26px;height:26px}
+.logo .tile{fill:var(--ink)}.logo .mk{stroke:var(--on-ink);fill:none;stroke-width:2;stroke-linecap:round}.logo .pt{fill:var(--on-ink)}
+.big{font:800 clamp(52px,14vw,92px)/.98 var(--display);letter-spacing:-.05em;text-wrap:balance;margin:48px 0 16px}
+.sub{color:var(--mut);font-size:17px;line-height:1.45;max-width:400px;margin-bottom:36px}
+.feat{position:relative;overflow:hidden;display:block;min-height:420px;border-radius:var(--r-hero);padding:30px;transition:border-color .2s,transform .2s}
+.feat:hover{border-color:var(--dim)}
+.feat:active{transform:scale(.99)}
+.feat>*:not(.isl){position:relative;z-index:1}
+.feat .k{font-size:13px;font-weight:500;color:var(--acc)}
+.feat h2{font-size:clamp(40px,10vw,60px);letter-spacing:-.045em;font-weight:800;line-height:1;margin:12px 0 10px}
+.feat p{color:var(--mut);max-width:300px;font-size:16px;line-height:1.45}
+.feat .chs{max-width:300px}
+.feat .go{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:34px;font-size:13px;color:var(--mut)}
+.feat .arrow{flex:none;width:44px;height:44px;border-radius:50%;background:var(--ink);color:var(--on-ink);display:grid;place-items:center}
+.isl{position:absolute;right:-34px;top:-20px;height:118%;width:auto;aspect-ratio:317/548;opacity:.9;pointer-events:none}
+.isl .land{fill:var(--s2);stroke:var(--line);stroke-width:1}
+.isl .glow{stroke:var(--acc);stroke-opacity:.16;stroke-width:12}
+.isl .rt{stroke:var(--acc);stroke-opacity:1;stroke-width:2}
+.sect{display:flex;justify-content:space-between;align-items:baseline;margin:44px 4px 12px}
+.sect .lb{font-size:13px}
+.list{border-radius:var(--r-card);overflow:hidden}
+.row{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:17px 20px;border-top:1px solid var(--line);cursor:not-allowed}
+.row:first-child{border-top:0}
+.row b{font-weight:600;font-size:16px;color:var(--mut);letter-spacing:-.015em}
+.row small{display:block;font-size:13px;color:var(--dim);margin-top:1px}
+.pill{flex:none;font-size:12px;font-weight:500;color:var(--dim);background:var(--s2);border-radius:99px;padding:4px 12px;white-space:nowrap}
+.foot{padding-block:36px 72px;font-size:13px;color:var(--dim);max-width:420px}
+
+/* Guide header */
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:16px 6px}
+.back{display:inline-flex;align-items:center;gap:4px;font-size:14px;font-weight:500;color:var(--mut);padding:7px 14px 7px 8px;border-radius:99px;transition:color .2s,background-color .2s}
+.back:hover{color:var(--ink);background:var(--s1)}
+.gh h1{font-size:clamp(54px,15vw,96px);letter-spacing:-.05em;line-height:.98;font-weight:800;margin:22px 0 16px}
+.gh .lead{color:var(--mut);font-size:17px;line-height:1.45;max-width:440px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:30px 0 16px}
+.facts div{border-top:1px solid var(--line);padding-top:12px}
+.facts b{display:block;font:700 17px var(--display);margin-top:2px;letter-spacing:-.02em}
+.note{font-size:13px;color:var(--dim);padding-bottom:30px;max-width:520px}
+.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--glass);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line)}
+.tabs .w{padding-block:10px}
+.seg{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2px;border-radius:18px;padding:3px}
+.seg button{display:flex;align-items:center;justify-content:center;gap:7px;font-size:13px;font-weight:500;color:var(--mut);background:none;border:0;border-radius:15px;padding:9px 4px;cursor:pointer;white-space:nowrap;transition:background-color .2s,color .2s}
+.seg button:hover{color:var(--ink)}
+.seg button[aria-selected=true]{background:var(--ink);color:var(--on-ink)}
+.tp{display:none;padding-block:36px 90px}
+.tp.on{display:block}
+h2.t{font-size:clamp(36px,9vw,52px);letter-spacing:-.045em;font-weight:800;line-height:1;margin-bottom:12px}
+.intro{color:var(--mut);font-size:16px;margin-bottom:28px;max-width:520px}
+
+/* Route */
+.mapwrap{display:grid;grid-template-columns:minmax(0,290px) minmax(0,1fr);gap:40px;align-items:start;margin-bottom:40px}
+.mp svg{width:100%;height:auto;display:block}
+.land{fill:var(--s1);stroke:var(--line);stroke-linejoin:round}
+.glow{fill:none;stroke:var(--acc);stroke-opacity:.14;stroke-width:9;stroke-linecap:round;stroke-linejoin:round}
+.rt{fill:none;stroke:var(--acc);stroke-opacity:.9;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.dash{stroke:var(--mut);stroke-opacity:.55;stroke-dasharray:2 3}
+.mp circle{fill:var(--bg);stroke:var(--acc);stroke-width:1.5}
+.mp circle.s{fill:var(--mut);stroke:none}
+.mp text{font:700 10px var(--sans);text-anchor:middle;fill:var(--acc)}
+.rr{padding:16px 0;border-top:1px solid var(--line)}
+.rr:first-child{border-top:0;padding-top:0}
+.rr .h{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.rr b{font:700 19px var(--display);letter-spacing:-.025em}
+.rr .h span{font-size:12.5px;color:var(--dim)}
+.rr p{font-size:14px;color:var(--mut);margin-top:2px}
+.rr .pl{color:var(--ink);font-size:13px;margin-top:6px}
+.rr .bt{font-size:12.5px;font-weight:500;color:var(--acc);margin-top:6px;display:block}
+.tl{position:relative}
+.tl::before{content:"";position:absolute;left:12px;top:14px;bottom:0;width:1px;background:var(--line)}
+.nd{display:grid;grid-template-columns:26px minmax(0,1fr);gap:14px;position:relative}
+.dot{width:9px;height:9px;border-radius:50%;margin:9px 0 0 8px;background:var(--bg);border:1.5px solid var(--dim);position:relative;z-index:1}
+.opt .dot{border-style:dashed}
+.stay .dot{width:26px;height:26px;margin:0;background:var(--acc);border:0;color:var(--bg);font:700 12px var(--display);display:grid;place-items:center}
+.start .dot{background:var(--ink);color:var(--on-ink)}
+.bd{padding-bottom:22px;min-width:0}
+.stay .bd{border-radius:var(--r-card);padding:20px 20px 18px;margin-bottom:12px}
+.hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.hd h3{font-size:18px;font-weight:700;letter-spacing:-.025em}
+.stay .hd h3{font-size:24px;font-weight:800;letter-spacing:-.035em}
+.bg{font-size:12.5px;font-weight:500;color:var(--acc);white-space:nowrap}
+.opt .bg{color:var(--dim)}
+.bd>p{margin-top:3px;color:var(--mut);font-size:14.5px}
+.chs{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.ch{font-size:12px;padding:4px 11px;background:var(--s2);border-radius:99px;color:var(--mut)}
+.ch.k{background:var(--acc-soft);color:var(--acc);font-weight:500}
+.lk{margin:-4px 0 14px 40px;font-size:12.5px;color:var(--dim)}
+.pick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
+.pick>div{background:var(--s2);border-radius:var(--r-in);padding:16px}
+.pick b{display:block;font:700 18px var(--display);letter-spacing:-.025em;margin-top:3px}
+.pick p{font-size:13px;color:var(--mut);margin-top:5px}
+.pickl{font-size:13px;font-weight:500;color:var(--acc);margin-top:16px}
+details{margin-top:12px}
+summary{display:inline-flex;align-items:center;cursor:pointer;font-size:12.5px;font-weight:500;color:var(--mut);list-style:none;background:var(--s2);border-radius:99px;padding:6px 14px;transition:color .2s}
+summary:hover{color:var(--ink)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";width:6px;height:6px;margin:-3px 0 0 9px;border:solid currentColor;border-width:0 1.6px 1.6px 0;transform:rotate(45deg);transition:transform .2s}
+details[open] summary::after{transform:rotate(-135deg);margin-top:3px}
+details p,details li{font-size:13.5px;color:var(--mut)}
+details p{margin-top:10px}
+details ul{margin:10px 0 0;padding-left:18px}
+details li{margin:6px 0}
+details b{color:var(--ink);font-weight:600}
+.fork{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:6px}
+.card{border-radius:var(--r-card);padding:22px;min-width:0}
+.fork h3{font-size:23px;font-weight:800;letter-spacing:-.035em;margin:6px 0}
+.fork p{font-size:13.5px;color:var(--mut);margin-bottom:8px}
+.fork .wet{color:var(--acc)}
+
+/* Unusual */
+.idx{border-radius:var(--r-card);overflow:hidden;margin-bottom:28px}
+.idx button{display:grid;grid-template-columns:104px minmax(0,1fr) 16px;gap:12px;align-items:baseline;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:15px 20px;color:var(--ink);cursor:pointer;font-size:15px;transition:background-color .2s}
+.idx button:first-child{border-top:0}
+.idx button:hover{background:var(--s2)}
+.idx .nm{font-size:13.5px;color:var(--mut)}
+.idx .pf{font-weight:600;letter-spacing:-.015em}
+.idx .ar{color:var(--dim);font-size:13px}
+.xp{border-radius:var(--r-hero);padding:28px;margin-bottom:14px;scroll-margin-top:calc(env(safe-area-inset-top,0px) + 80px)}
+.xp>.lb{color:var(--acc)}
+.xp h3{font-size:34px;font-weight:800;letter-spacing:-.045em;line-height:1.05;margin:8px 0 6px}
+.xp .hk{color:var(--mut);font-size:15px;margin-bottom:20px}
+.where{background:var(--acc-soft);border-radius:var(--r-in);padding:16px 18px 18px;margin-bottom:10px}
+.where .lb{color:var(--acc)}
+.where ul{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:14px}
+.where li b{display:block;font:700 17px var(--display);letter-spacing:-.02em;color:var(--ink);line-height:1.3}
+.where li span{display:block;font-size:13px;color:var(--mut);margin-top:1px}
+.plan{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;padding:14px 4px 4px;font-size:14.5px;font-weight:500}
+.plan .lb{padding-top:2px}
+.know{border-top:1px solid var(--line);margin-top:14px;padding-top:14px;font-size:13.5px;color:var(--dim);line-height:1.6}
+.know .lb{display:block;margin-bottom:3px}
+
+/* Seasons */
+.scroll{overflow-x:auto}
+.hm{width:100%;border-collapse:separate;border-spacing:3px;min-width:420px}
+.hm th{text-align:left;font-weight:500;font-size:13px;padding-right:10px;white-space:nowrap;color:var(--ink)}
+.hm td{border-radius:7px;height:28px;padding:0;text-align:center;font-size:10.5px;color:var(--dim);font-weight:500}
+.hm .b{background:var(--acc)}
+.hm .o{background:var(--acc-mid)}
+.hm .w{background:var(--s1);border:1px solid var(--line)}
+.lgd{display:flex;gap:18px;font-size:12.5px;color:var(--mut);margin:16px 0 28px;flex-wrap:wrap}
+.lgd i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:7px;vertical-align:-1px}
+.call{border-radius:var(--r-card);padding:22px;margin-bottom:12px}
+.call h3{font-size:19px;font-weight:700;letter-spacing:-.025em;margin-bottom:8px}
+.call p{font-size:14.5px;color:var(--mut);margin-bottom:8px}
+.call p:last-child{margin-bottom:0}
+.fine{font-size:12.5px;color:var(--dim);margin-top:18px}
+
+/* Transport */
+.tr{display:grid;grid-template-columns:120px minmax(0,1fr) minmax(0,1fr);gap:20px;margin-bottom:10px}
+.tr h3{font-size:20px;font-weight:800;letter-spacing:-.03em}
+.tr .tag{font-size:12.5px;font-weight:500;color:var(--acc)}
+.tr p{font-size:13.5px;color:var(--mut)}
+.tr .lb{display:block;margin-bottom:2px}
+table.tt{width:100%;border-collapse:collapse;font-size:13.5px}
+.tt th{text-align:left;font-size:12.5px;font-weight:600;padding-bottom:10px;color:var(--ink)}
+.tt td{border-top:1px solid var(--line);padding:11px 12px 11px 0}
+.tt td+td{color:var(--mut)}
+h3.sm{font-size:26px;letter-spacing:-.04em;font-weight:800;margin:36px 0 12px}
+
+/* Plan */
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.grid h3{font-size:19px;font-weight:700;letter-spacing:-.025em;margin-bottom:10px}
+.grid ul{padding-left:18px;font-size:13.5px;color:var(--mut)}
+.grid li{margin:7px 0}
+
+@media(max-width:640px){
+  .mapwrap,.fork,.grid,.pick{grid-template-columns:minmax(0,1fr)}
+  .mapwrap{gap:28px}
+  .mp svg{max-width:300px;margin:0 auto}
+  .tr{grid-template-columns:minmax(0,1fr);gap:10px}
+  .idx button{grid-template-columns:86px minmax(0,1fr) 12px;padding-inline:16px}
+  .xp{padding:22px}
+  .facts{gap:10px}
+  .feat{min-height:440px;padding:26px}
+  .isl{right:-70px;opacity:.5}
+  .seg button{flex-direction:column;gap:3px;font-size:11px;padding:8px 0 7px}
+}
+
+/* v2 layout */
+.w{max-width:1080px}
+.tp{max-width:780px;margin-inline:auto}
+#unusual.tp{max-width:none}
+.tabs .seg{max-width:560px;margin-inline:auto}
+.soons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.soon{position:relative;display:flex;flex-direction:column;justify-content:flex-end;gap:2px;min-height:132px;padding:18px 20px;border:1px dashed var(--line);border-radius:var(--r-card);background:transparent;cursor:not-allowed;color:var(--dim)}
+.soon svg.i{position:absolute;top:18px;right:18px;width:18px;height:18px;opacity:.7}
+.soon b{font:700 22px var(--display);letter-spacing:-.03em;color:var(--mut)}
+.soon span{font-size:12.5px}
+.feat{min-height:440px}
+.feat p,.feat .chs{max-width:340px}
+.isl{right:4%;opacity:.95}
+.hero{position:relative;overflow:hidden;border-radius:var(--r-hero);min-height:560px;margin-top:14px;display:flex;flex-direction:column;justify-content:space-between;gap:48px;padding:40px;color:#fff;background:#0e1730}
+.scene{position:absolute;inset:0;width:100%;height:100%}
+.hero>*:not(.scene){position:relative}
+.hc .lb{color:rgba(255,255,255,.78)}
+.hero h1{font-size:clamp(58px,13vw,128px);line-height:.94;letter-spacing:-.055em;font-weight:800;margin:14px 0 18px;color:#fff}
+.hero .lead{color:rgba(255,255,255,.86);max-width:420px;font-size:17px}
+.hero .facts{margin:0;gap:0;background:rgba(0,0,0,.34);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:16px 20px}
+.hero .facts div{border:0;padding:0}
+.hero .facts .lb{color:rgba(255,255,255,.7)}
+.hero .facts b{color:#fff}
+.gh .note{padding-top:16px}
+.bd>p.also{font-size:13px;color:var(--dim);margin-top:8px}
+.also span{color:var(--mut);font-weight:600;margin-right:8px}
+.lk{display:flex;align-items:center;gap:10px}
+.lk::before{content:"";width:14px;height:1px;background:var(--dim);flex:none}
+summary{border:1px solid var(--acc-mid);background:transparent;color:var(--acc);font-weight:600;font-size:13px;border-radius:12px;padding:9px 14px 9px 16px;transition:background-color .2s}
+summary:hover{background:var(--acc-soft);color:var(--acc)}
+.ux{display:grid;grid-template-columns:230px minmax(0,1fr);gap:44px;align-items:start}
+.ux aside{position:sticky;top:calc(env(safe-area-inset-top,0px) + 84px)}
+.ux .idx{border-radius:var(--r-card);margin:0;padding:6px}
+.ux .idx button{grid-template-columns:minmax(0,1fr);gap:0;padding:11px 14px;border:0;border-radius:16px}
+.ux .idx .nm{font:700 15px var(--display);color:var(--ink);letter-spacing:-.02em}
+.ux .idx .pf{font-weight:400;font-size:12.5px;color:var(--dim)}
+.ux .idx .ar{display:none}
+.ux .idx button.on{background:var(--acc-soft)}
+.ux .idx button.on .nm{color:var(--acc)}
+.xp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,260px);column-gap:28px;align-items:start}
+.xp>*{grid-column:1}
+.xp>.xmap{grid-column:2;grid-row:1/span 7;position:sticky;top:calc(env(safe-area-inset-top,0px) + 96px);background:var(--s2);border-radius:20px;padding:12px 12px 8px}
+.xmap svg{width:100%;height:auto;display:block}
+.xmap p{font-size:12px;color:var(--dim);margin-top:6px;text-align:center}
+.mland{fill:var(--s1);stroke:var(--line);stroke-width:1.2;vector-effect:non-scaling-stroke}
+.mh{fill:var(--acc);opacity:.22}
+.md{fill:var(--acc)}
+.mt{font:700 11px var(--sans);fill:var(--ink);paint-order:stroke;stroke:var(--s2);stroke-width:3px}
+@media(max-width:860px){.soons{grid-template-columns:repeat(2,minmax(0,1fr))}.ux{grid-template-columns:minmax(0,1fr);gap:20px}.ux aside{position:static}.ux .idx{display:flex;overflow-x:auto;gap:2px}.ux .idx button{min-width:150px}
+ .xp{grid-template-columns:minmax(0,1fr)}.xp>.xmap{grid-column:1;grid-row:4;position:static;max-width:320px;margin-bottom:16px}}
+@media(max-width:640px){.hero{padding:24px;min-height:520px}.soon{min-height:112px}.isl{right:-70px;opacity:.5}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Editorial layout refresh — structural changes only; existing palette is retained. */
+.home-editorial{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(320px,.9fr);gap:18px;align-items:stretch;margin-top:8px}
+.home-editorial>.feat{min-height:490px;height:100%;display:flex;flex-direction:column;justify-content:flex-start;padding:34px}
+.home-editorial>.feat .go{margin-top:auto;padding-top:26px}
+.destinations-panel{grid-column:2;grid-row:1;display:flex;flex-direction:column;min-width:0}
+.destinations-panel>.sect{margin:0 4px 12px;padding-top:4px}
+.destinations-panel>.soons{margin-top:0;align-content:start;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.destinations-panel>.soons .soon{min-height:126px}
+.destinations-panel>.soons .soon b{font-size:20px}
+.home-editorial>.feat .isl{right:-2%;height:112%;opacity:.86}
+
+.guide-layout{max-width:1080px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px));display:grid;grid-template-columns:184px minmax(0,1fr);gap:42px;align-items:start}
+.guide-layout>.tabs{position:sticky;top:calc(env(safe-area-inset-top,0px) + 22px);z-index:8;align-self:start;background:transparent;border:0;backdrop-filter:none;-webkit-backdrop-filter:none;padding:0;margin-top:12px}
+.guide-layout>.tabs .w{width:100%;max-width:none;padding:0}
+.guide-layout>.tabs .seg{display:flex;flex-direction:column;gap:4px;max-width:none;margin:0;padding:7px;border-radius:20px}
+.guide-layout>.tabs .seg button{justify-content:flex-start;gap:12px;padding:12px 14px;border-radius:14px;font-size:13.5px}
+.guide-layout>.tabs .seg button svg.i{width:17px;height:17px}
+.guide-layout>main.w{width:100%;max-width:none;padding-left:0;padding-right:0;min-width:0}
+.guide-layout .tp{max-width:820px;margin:0}
+.guide-layout #unusual.tp{max-width:none}
+.guide-layout .tp.on{padding-top:22px}
+
+/* Route overview + destination-card timeline: quick facts first, detail on demand. */
+#route .mapwrap{grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:28px;margin-bottom:30px;padding-bottom:22px;border-bottom:1px solid var(--line)}
+#route .mp{position:sticky;top:26px;max-width:190px;padding:12px;background:var(--s1);border:1px solid var(--line);border-radius:20px}
+#route .rr{padding:13px 0}
+#route .rr b{font-size:18px}
+#route .rr p{font-size:13px;line-height:1.45}
+#route .rr .pl{font-size:12.5px}
+#route .tl{max-width:760px;margin-inline:auto}
+#route .tl::before{left:13px;top:20px;bottom:18px}
+#route .nd{grid-template-columns:28px minmax(0,1fr);gap:12px;margin-bottom:3px}
+#route .nd .bd{padding:16px 18px 17px;margin-bottom:8px;border:1px solid var(--line);border-radius:18px;background:var(--s1);box-shadow:inset 0 1px 0 var(--hi),var(--shadow)}
+#route .nd.stay .bd{padding:20px;margin-bottom:12px;border-radius:22px}
+#route .nd .hd h3{font-size:18px}
+#route .nd.stay .hd h3{font-size:22px}
+#route .nd .bd>p{font-size:13.5px;line-height:1.5}
+#route .nd .chs{margin-top:9px}
+#route .lk{margin:0 0 12px 40px;font-size:12px}
+#route details{margin-top:10px}
+#route summary{padding:6px 11px;font-size:12px}
+#route .pick{gap:8px}
+#route .pick>div{padding:13px}
+
+@media(max-width:760px){
+ .home-editorial{grid-template-columns:minmax(0,1fr);gap:0}
+ .home-editorial>.feat{grid-column:1;grid-row:1;min-height:430px}
+ .destinations-panel{grid-column:1;grid-row:2;margin-top:28px}
+ .destinations-panel>.sect{margin:0 4px 12px}
+ .destinations-panel>.soons{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .guide-layout{display:block;padding:0;}
+ .guide-layout>.tabs{position:sticky;top:env(safe-area-inset-top,0px);margin:0;background:var(--glass);border-bottom:1px solid var(--line);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);}
+ .guide-layout>.tabs .w{padding:8px 18px}
+ .guide-layout>.tabs .seg{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));flex-direction:row;gap:2px;padding:3px;border-radius:16px}
+ .guide-layout>.tabs .seg button{flex-direction:column;justify-content:center;gap:3px;padding:8px 2px 7px;font-size:11px}
+ .guide-layout>main.w{padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
+ .guide-layout .tp.on{padding-top:28px}
+ #route .mapwrap{grid-template-columns:minmax(0,1fr);gap:18px}
+ #route .mp{position:static;max-width:210px;margin:0 auto}
+}
+@media(max-width:420px){.home-editorial>.feat{padding:25px}.destinations-panel>.soons{gap:8px}.destinations-panel>.soons .soon{padding:15px;min-height:108px}.destinations-panel>.soons .soon b{font-size:18px}}
+</style>
+
+<!-- LANDING -->
+<div id="home">
+  <div class="w">
+    <div class="brand"><span class="logo"><svg viewBox="0 0 26 26" aria-hidden="true"><rect class="tile" width="26" height="26" rx="8"/><path class="mk" d="M8 18c0-4 10-3 10-6s-4-3-4-1"/><circle class="pt" cx="8" cy="18" r="1.8"/><circle class="pt" cx="17" cy="8" r="1.8"/></svg>Road notes</span><div class="theme" role="group" aria-label="Appearance"><button type="button" data-th="dark" aria-pressed="true"><svg class="i" aria-hidden="true"><use href="#i-moon"/></svg><span>Dark</span></button><button type="button" data-th="light" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#i-sun"/></svg><span>Light</span></button></div></div>
+    <h1 class="big">Where to next?</h1>
+    <p class="sub">Route notes for trips, one country at a time. Pick a place to open its guide.</p>
+
+    <div class="home-editorial">
+    <a class="feat" href="#route">
+<svg class="isl" viewBox="0 0 317 548" aria-hidden="true"><polygon points="58.9,29.5 97.5,25.6 125.8,62.0 158.0,88.0 173.4,98.4 200.5,153.0 226.2,189.4 241.7,218.0 267.4,270.0 286.7,299.9 297.0,354.5 303.4,410.4 276.4,465.0 241.7,504.0 212.1,507.9 164.4,527.4 143.8,533.9 123.3,527.4 96.2,519.6 67.9,465.0 49.9,402.6 46.0,367.5 42.2,322.0 31.9,259.6 42.2,205.0 55.0,140.0 61.5,94.5 74.3,55.5" class="land"/><polyline points="47.5,366 49.9,402.6 96.2,519.6 127.1,530.0 156.7,527.4 233.9,487.1 203.1,410.4 167.0,397.4 165.7,268.7 69.2,47.7" class="glow"/><polyline points="47.5,366 49.9,402.6 96.2,519.6 127.1,530.0 156.7,527.4 233.9,487.1 203.1,410.4 167.0,397.4 165.7,268.7 69.2,47.7" class="rt"/></svg>      <span class="k">December to March</span>
+      <h2>Sri Lanka</h2>
+      <p>South coast, hill country, the Cultural Triangle and a little of the north.</p>
+      <div class="chs"><span class="ch">12+ nights</span><span class="ch">Negombo to Jaffna</span><span class="ch">Scooter, train, tuk-tuk</span></div>
+      <div class="go"><span>East coast is not covered here</span><span class="arrow" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span></div>
+    </a>
+
+    <div class="destinations-panel">
+    <div class="sect"><span class="lb">Coming soon</span><span class="lb">6</span></div>
+    <div class="soons"><div class="soon" aria-disabled="true"><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg><b>Bangkok</b><span>Coming soon</span></div><div class="soon" aria-disabled="true"><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg><b>Nepal</b><span>Coming soon</span></div><div class="soon" aria-disabled="true"><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg><b>Thailand</b><span>Coming soon</span></div><div class="soon" aria-disabled="true"><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg><b>Laos</b><span>Coming soon</span></div><div class="soon" aria-disabled="true"><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg><b>Cambodia</b><span>Coming soon</span></div><div class="soon" aria-disabled="true"><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg><b>Vietnam</b><span>Coming soon</span></div></div>
+    </div>
+    </div>
+    <p class="foot">Guides open one at a time. Weather and prices change, so check close to your dates.</p>
+  </div>
+</div>
+
+<!-- GUIDE -->
+<div id="guide" hidden>
+  <header class="gh"><div class="w">
+    <div class="topbar"><a class="back" href="#home"><svg class="i" aria-hidden="true"><use href="#i-back"/></svg>All guides</a><div class="theme" role="group" aria-label="Appearance"><button type="button" data-th="dark" aria-pressed="true"><svg class="i" aria-hidden="true"><use href="#i-moon"/></svg><span>Dark</span></button><button type="button" data-th="light" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#i-sun"/></svg><span>Light</span></button></div></div>
+    <div class="hero"><svg class="scene" viewBox="0 0 1000 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e1730"/><stop offset=".55" stop-color="#6a3f4a"/><stop offset="1" stop-color="#f0a463"/></linearGradient><linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".6"/></linearGradient></defs>
+<rect width="1000" height="560" fill="url(#sky)"/><circle cx="730" cy="340" r="150" fill="#ffd9a0" opacity=".14"/><circle cx="730" cy="340" r="68" fill="#ffd9a0" opacity=".92"/>
+<path d="M0 370C150 300 260 345 400 305S650 275 780 325 940 305 1000 335V560H0Z" fill="#2b3454"/>
+<path d="M0 430C120 365 240 405 380 355S640 335 780 395 930 375 1000 405V560H0Z" fill="#1c3a3b"/>
+<g fill="none" stroke="#8fd0a0" stroke-opacity=".22" stroke-width="2"><path d="M0 455C200 405 400 435 600 385S900 425 1000 415"/><path d="M0 480C200 430 400 460 600 410S900 450 1000 440"/><path d="M0 505C200 455 400 485 600 435S900 475 1000 465"/></g>
+<path d="M0 500C250 475 500 520 1000 490V560H0Z" fill="#0a2535"/><g fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="2" stroke-linecap="round"><path d="M80 525q40-10 80 0t80 0"/><path d="M420 540q40-10 80 0t80 0"/><path d="M700 518q40-10 80 0t80 0"/></g>
+<g fill="none" stroke="#06121b" stroke-linecap="round"><path d="M120 505C126 440 140 390 168 345" stroke-width="7"/><g stroke-width="5"><path d="M168 345C122 322 92 338 70 366"/><path d="M168 345C152 300 192 290 235 312"/><path d="M168 345C204 332 244 352 254 384"/><path d="M168 345C132 352 120 384 126 404"/></g></g>
+<rect y="300" width="1000" height="260" fill="url(#scr)"/></svg>
+      <div class="hc"><span class="lb">Sri Lanka, December to March</span><h1>From coast<br>to hills.</h1><p class="lead">Start on south-coast beaches, climb into tea country, then wander up to ancient rock fortresses. Pick a base, stay a few nights, move on.</p></div>
+      <div class="facts"><div><span class="lb">Season</span><b>Dec–Mar</b></div><div><span class="lb">Length</span><b>12+ nights</b></div><div><span class="lb">Line</span><b>Negombo to Jaffna</b></div></div>
+    </div>
+    <p class="note">Covers the west and south coast, the hills, the Cultural Triangle and the far north. The east coast runs on a different season and is not part of this guide.</p>
+  </div></header>
+
+  <div class="guide-layout">
+  <nav class="tabs" role="tablist" aria-label="Guide sections"><div class="w"><div class="seg">
+    <button role="tab" data-t="route"><svg class="i" aria-hidden="true"><use href="#i-route"/></svg><span>Route</span></button><button role="tab" data-t="unusual"><svg class="i" aria-hidden="true"><use href="#i-spark"/></svg><span>Unusual</span></button><button role="tab" data-t="seasons"><svg class="i" aria-hidden="true"><use href="#i-cal"/></svg><span>Seasons</span></button><button role="tab" data-t="transport"><svg class="i" aria-hidden="true"><use href="#i-bus"/></svg><span>Transport</span></button><button role="tab" data-t="plan"><svg class="i" aria-hidden="true"><use href="#i-list"/></svg><span>Plan</span></button>
+  </div></div></nav>
+
+  <main class="w">
+
+  <!-- ROUTE -->
+  <section class="tp" id="route">
+    <div class="mapwrap">
+      <div class="mp"><svg viewBox="0 0 317 548" role="img" aria-label="Schematic route map of Sri Lanka from Negombo in the west, down the coast, up through the hills and north to Jaffna">
+        <polygon points="58.9,29.5 97.5,25.6 125.8,62.0 158.0,88.0 173.4,98.4 200.5,153.0 226.2,189.4 241.7,218.0 267.4,270.0 286.7,299.9 297.0,354.5 303.4,410.4 276.4,465.0 241.7,504.0 212.1,507.9 164.4,527.4 143.8,533.9 123.3,527.4 96.2,519.6 67.9,465.0 49.9,402.6 46.0,367.5 42.2,322.0 31.9,259.6 42.2,205.0 55.0,140.0 61.5,94.5 74.3,55.5" class="land"/>
+        <polyline points="47.5,366 49.9,402.6 96.2,519.6 127.1,530.0 156.7,527.4 233.9,487.1 203.1,410.4 167.0,397.4 165.7,268.7 69.2,47.7" class="glow"/>
+        <polyline points="47.5,366 49.9,402.6 96.2,519.6 127.1,530.0 156.7,527.4 233.9,487.1 203.1,410.4 167.0,397.4 165.7,268.7 69.2,47.7" class="rt"/>
+        <line x1="69.2" y1="47.7" x2="28.0" y2="65.9" class="dash"/>
+        <circle cx="28.0" cy="65.9" r="3" class="s"/>
+        <circle cx="233.9" cy="487.1" r="3" class="s"/>
+        <circle cx="47.5" cy="366" r="10"/><text x="47.5" y="369.5">N</text>
+        <circle cx="49.9" cy="402.6" r="10"/><text x="49.9" y="406.1">C</text>
+        <circle cx="96.2" cy="519.6" r="10"/><text x="96.2" y="523.1">1</text>
+        <circle cx="127.1" cy="530.0" r="10"/><text x="127.1" y="533.5">2</text>
+        <circle cx="156.7" cy="527.4" r="10"/><text x="156.7" y="530.9">3</text>
+        <circle cx="203.1" cy="410.4" r="10"/><text x="203.1" y="413.9">4</text>
+        <circle cx="167.0" cy="397.4" r="10"/><text x="167.0" y="400.9">5</text>
+        <circle cx="165.7" cy="268.7" r="10"/><text x="165.7" y="272.2">6</text>
+        <circle cx="69.2" cy="47.7" r="10"/><text x="69.2" y="51.2">7</text>
+      </svg></div>
+      <div>
+        <div class="rr"><div class="h"><b>Coast</b><span>Stays 1–3</span></div><p>Surf in the morning, whale boats at dawn and long café afternoons.</p><span class="bt">Best Dec–Mar</span><p class="pl">Negombo · Colombo · Unawatuna or Galle · Mirissa · Hiriketiya</p></div>
+        <div class="rr"><div class="h"><b>Hills</b><span>Stays 4–5</span></div><p>Cooler air, tea estates, and hikes to bridges and waterfalls.</p><span class="bt">Best Dec–Mar</span><p class="pl">Ella · Nuwara Eliya · Bomburu Ella</p></div>
+        <div class="rr"><div class="h"><b>Cultural Triangle</b><span>Stay 6</span></div><p>A rock fortress to climb, a cave temple, and quiet village rides.</p><span class="bt">Good most of the year</span><p class="pl">Sigiriya · Dambulla</p></div>
+        <div class="rr"><div class="h"><b>The North</b><span>Optional</span></div><p>Forts and temples in Jaffna, then a local boat to an island of wild horses.</p><span class="bt">Best Apr–Sep</span><p class="pl">Jaffna · Delft Island</p></div>
+      </div>
+    </div>
+
+    <div class="tl">
+      <div class="nd stop start"><i class="dot"></i><div class="bd"><div class="hd"><h3>Negombo</h3><span class="bg">Start</span></div><p>The beach town closest to the airport. Land, sleep, and move on the next morning.</p><div class="chs"><span class="ch k">Near the airport</span><span class="ch">Beach</span><span class="ch">1 night</span></div><details><summary>More details</summary><p>About 10 km from the airport, roughly 20–30 minutes. Spend the first night or a relaxed first day here to shake off the flight, then head to Colombo.</p></details></div></div>
+      <div class="lk">About 35 km to Colombo · 1–1.5 h depending on traffic</div>
+
+      <div class="nd stop start"><i class="dot"></i><div class="bd"><div class="hd"><h3>Colombo</h3></div><p>A day or half a day, then south by expressway.</p></div></div>
+      <div class="lk">About 80–85 km to Balapitiya · 1.5–2 h by expressway</div>
+
+      <div class="nd opt"><i class="dot"></i><div class="bd"><div class="hd"><h3>Madu Ganga, Balapitiya</h3><span class="bg">Optional</span></div><p>Mangrove boat safari, about 1.5–2 hours.</p><p class="also"><span>Highlights</span>Island temple, Cinnamon island, Fish spa, Go at dawn</p><details><summary>More details</summary><p>A Ramsar-listed estuary with over 60 small islands and a rich mix of birds and wildlife. Dawn gives cooler air and the most activity. Operators cluster near the Balapitiya bridge on the A2 road.</p></details></div></div>
+
+      <div class="nd opt"><i class="dot"></i><div class="bd"><div class="hd"><h3>Hikkaduwa</h3><span class="bg">Optional</span></div><p>Beach, cafés and a good place to pick up a scooter.</p><p class="also"><span>Highlights</span>Beach, Cafés, Scooter hire</p></div></div>
+
+      <div class="nd opt"><i class="dot"></i><div class="bd"><div class="hd"><h3>BlueWave Sea Turtle Sanctuary</h3><span class="bg">Optional</span></div><p>Turtle sanctuary in Hikkaduwa. Get hands-on with eggs and hatchlings.</p><p class="also"><span>Highlights</span>Hands-on, Hatchlings</p><details><summary>More details</summary><p>You can spend a couple of days helping: placing eggs in the hatching area, seeing newborn turtles, and helping to feed and clean them. More turtle ideas in the Unusual tab.</p></details></div></div>
+      <div class="lk">Balapitiya to Galle is about 45 km · 45–60 min</div>
+
+      <div class="nd stay"><i class="dot">1</i><div class="bd">
+        <div class="hd"><h3>Your south coast base</h3><span class="bg">2+ nights</span></div>
+        <p>Pick one home and day-trip from it. Everything from Talpe to Weligama is within easy reach.</p>
+        <div class="pickl">Choose one</div>
+        <div class="pick">
+          <div><span class="lb">Jungle vibe</span><b>Unawatuna</b><p>Forest-backed bay with Jungle Beach nearby. Slow mornings and beach hopping.</p></div>
+          <div><span class="lb">City vibe</span><b>Galle</b><p>Fort lanes, shops, cafés and the old town. Best walked in the late afternoon.</p></div>
+        </div>
+      </div></div>
+      <div class="lk">Beach hops along the coast road, east from your base</div>
+
+      <div class="nd stop"><i class="dot"></i><div class="bd"><div class="hd"><h3>Talpe</h3></div><p>Quiet beach with a natural rock pool.</p><p class="also"><span>Highlights</span>Dolphin and turtle boats</p><details><summary>More details</summary><p>Calm and tranquil, just outside Galle. A slower morning away from the Unawatuna crowds.</p></details></div></div>
+
+      <div class="nd stop"><i class="dot"></i><div class="bd"><div class="hd"><h3>Koggala</h3></div><p>Rarely crowded beach and lagoon, about 15 km east of Galle.</p><p class="also"><span>Highlights</span>Kayak, Birdwatching, Stilt fishermen</p><details><summary>More details</summary><p>Koggala Lake sits just behind the beach. Kayak under the mangroves, or take a boat to islands with a cinnamon plantation, a temple and a bird sanctuary. Stilt fishermen work the coast between Koggala and Ahangama.</p></details></div></div>
+
+      <div class="nd stop"><i class="dot"></i><div class="bd"><div class="hd"><h3>Ahangama &amp; Midigama</h3></div><p>The surf and café stretch of the coast: reef breaks and slow brunches.</p><p class="also"><span>Highlights</span>Reef breaks, Brunch</p><details><summary>More details</summary><p>Reef breaks suit intermediate and advanced surfers. Bohemian cafés and sundowner bars. Kip Café is a popular brunch stop.</p></details></div></div>
+
+      <div class="nd stop"><i class="dot"></i><div class="bd"><div class="hd"><h3>Weligama</h3></div><p>The easiest bay on the coast to learn to surf.</p><p class="also"><span>Highlights</span>Beginner waves, Surf schools</p><details><summary>More details</summary><p>Gentle sandy-bottom break, mostly 1–4 ft, with dozens of surf schools and board hire. Coffee at Nomad Café, sunset DJs at Ceylon Sliders.</p></details></div></div>
+
+      <div class="nd stay"><i class="dot">2</i><div class="bd"><div class="hd"><h3>Mirissa</h3><span class="bg">2 nights</span></div><p>Watch the sun go down from a palm-covered hill, then look for whales at dawn.</p><div class="chs"><span class="ch k">Whales Nov–Apr</span><span class="ch k">Fireflies at Parrot Rock</span><span class="ch">Coconut Tree Hill</span><span class="ch">Secret Beach</span></div>
+        <details><summary>More details</summary><ul>
+          <li><b>Coconut Tree Hill:</b> free. Sunrise, or 30–45 min before sunset. Stay on the paths, it borders private land.</li>
+          <li><b>Parrot Rock:</b> wade across at low tide, short climb. Sunrise or sunset. Stay on after dark: fireflies have shown up here on many visits.</li>
+          <li><b>Whale watching:</b> boats leave the harbour around 06:30 for 3–4 hours. Blue whales most consistent Jan–Mar. Never guaranteed.</li>
+          <li><b>Turtles:</b> snorkel tours run from Mirissa.</li>
+          <li><b>Secret Beach:</b> 10–15 min walk from southern Mirissa. Rock pool, beach bar, sunset party mood. Skip the walk at midday.</li>
+          <li><b>Mirissa Point:</b> surf for intermediate and advanced. Sharp coral, wear reef booties.</li>
+          <li><b>After dark:</b> fireflies also turn up by the roadside. It varies, so ask your host. More in the Unusual tab.</li>
+        </ul></details></div></div>
+      <div class="lk">8–10 km east to Madiha, on the way to Hiriketiya</div>
+
+      <div class="nd stop"><i class="dot"></i><div class="bd"><div class="hd"><h3>Doctor’s House, Madiha</h3></div><p>200-year-old former Dutch and Ayurvedic hospital, now a beachside café-bar.</p><p class="also"><span>Highlights</span>Italian, Vegan options, Afternoon party</p><details><summary>More details</summary><p>Wine and beer, vegan and gluten-free options, surf-party mood in the afternoon. Listed hours 7:30 am to 10:30 pm. Confirm before you go.</p></details></div></div>
+
+      <div class="nd stay"><i class="dot">3</i><div class="bd"><div class="hd"><h3>Hiriketiya</h3><span class="bg">2 nights</span></div><p>A small bay for surfing, swimming and hopping between cafés.</p><div class="chs"><span class="ch">Surf</span><span class="ch k">Crowded, go early</span></div><details><summary>More details</summary><p>Use it as a base for the neighbouring beaches by scooter or tuk-tuk.</p></details></div></div>
+
+      <div class="nd opt"><i class="dot"></i><div class="bd"><div class="hd"><h3>Tangalle</h3><span class="bg">Optional</span></div><p>A night on a quiet stretch of beach before Yala.</p><p class="also"><span>Highlights</span>Quiet</p></div></div>
+      <div class="lk">Detour inland toward Yala, then up to Ella</div>
+
+      <div class="nd opt"><i class="dot"></i><div class="bd"><div class="hd"><h3>Elephant road</h3><span class="bg">Detour</span></div><p>Wild elephants sometimes stand on the Yala-side roads.</p><p class="also"><span>Highlights</span>Safari optional, Keep your distance</p><details><summary>More details</summary><p>Never crowd them, and treat any sighting as a bonus. One rider saw two on this stretch. Sightings are never guaranteed.</p></details></div></div>
+
+      <div class="nd stay"><i class="dot">4</i><div class="bd"><div class="hd"><h3>Ella</h3><span class="bg">2–3 nights</span></div><p>Climb Ella Rock in the morning, then walk to the Nine Arch Bridge and Ravana Falls.</p><div class="chs"><span class="ch">Ella Rock</span><span class="ch">Little Adam’s Peak</span><span class="ch">Nine Arch Bridge</span><span class="ch">Ravana Falls</span></div><details><summary>More details</summary><p>Also a Buddhist monastery. Easy to stay longer than you planned.</p></details></div></div>
+      <div class="lk">Scenic train or scooter through tea country · pack rain gear, expect mist</div>
+
+      <div class="nd stay"><i class="dot">5</i><div class="bd"><div class="hd"><h3>Nuwara Eliya</h3><span class="bg">1–2 nights</span></div><p>Cool mornings among tea plantations, a lake in town and waterfalls nearby.</p><div class="chs"><span class="ch">Lover’s Leap</span><span class="ch k">Bomburu Ella</span><span class="ch">Gregory Lake</span><span class="ch">Tea gardens</span></div>
+        <details><summary>More details</summary>
+          <p><b>Bomburu Ella:</b> Sri Lanka’s widest waterfall, a spread of cascades in the Sita Eliya Kandapola forest reserve. About 30–40 min from Nuwara Eliya by tuk-tuk, scooter or car, then a short walk of roughly 1.3–2 km from the car park. Lovely in the rainy season (Oct–Jan). From Ella it’s 1.5–2 h.</p>
+          <p><b>Side trip, Sri Pada (Adam’s Peak):</b> overnight pilgrimage hike to catch sunrise. Start from Nallathanniya (Hatton and Maskeliya side). Allow several hours each way plus 1–2 days with recovery. Expect a queue near the final stairs: one traveller waited about four hours. Don’t pair it with a long transfer day.</p>
+          <p><b>Side trip, Sinharaja rainforest:</b> guided trek with waterfalls and lizards. Expect leeches.</p>
+        </details></div></div>
+      <div class="lk">Long transfer, via Kandy · start early</div>
+
+      <div class="nd stay"><i class="dot">6</i><div class="bd"><div class="hd"><h3>Sigiriya &amp; Dambulla</h3><span class="bg">3+ nights</span></div><p>Climb Sigiriya Rock, visit the Dambulla cave temple and catch sunrise from Pidurangala.</p><div class="chs"><span class="ch k">Pidurangala sunrise</span><span class="ch">Sigiriya Rock</span><span class="ch">Dambulla Caves</span></div><details><summary>More details</summary><p>Stay in Sigiriya and explore Dambulla from there. Pidurangala at sunrise gives the best view of Lion Rock.</p></details></div></div>
+    </div>
+
+    <div class="lk" style="margin:6px 0 10px">Choose your ending</div>
+    <div class="fork">
+      <div class="card"><span class="lb">Go north</span><h3>Jaffna &amp; Delft Island</h3><p>Jaffna Fort, Nallur Temple, local markets. Then the local boat to Delft: wild horses, coral-stone walls, fort ruins, baobab trees, huts to sleep in.</p><p class="wet">The north is wet roughly Nov–Feb. Best Apr–Sep.</p><details><summary>Leaving from Jaffna</summary><p><b>Ferry:</b> Kankesanthurai to Nagapattinam, Tamil Nadu. Check sailing dates, fares, baggage rules and weather cancellations first.</p><p><b>Colombo:</b> train or bus, most of a day. Stay overnight before an international flight.</p></details></div>
+      <div class="card"><span class="lb">Head home</span><h3>Back to Colombo</h3><p>Straight from Sigiriya. The sensible choice in Dec–Feb, when the north is wet.</p></div>
+    </div>
+  </section>
+
+  <!-- UNUSUAL -->
+  <section class="tp" id="unusual">
+    <h2 class="t">Unusual experiences</h2>
+    <p class="intro">Six things that rarely make a standard itinerary, each pinned to where you can find it.</p>
+
+    <div class="ux"><aside><div class="idx" role="list">
+      <button data-go="x-elephants"><span class="nm">Elephants</span><span class="pf">Udawalawe, Yala road</span><span class="ar">↓</span></button>
+      <button data-go="x-turtles"><span class="nm">Turtles</span><span class="pf">Hikkaduwa, Mirissa</span><span class="ar">↓</span></button>
+      <button data-go="x-fireflies"><span class="nm">Fireflies</span><span class="pf">Parrot Rock, Mirissa</span><span class="ar">↓</span></button>
+      <button data-go="x-horses"><span class="nm">Wild horses</span><span class="pf">Delft Island</span><span class="ar">↓</span></button>
+      <button data-go="x-hiking"><span class="nm">Multi-day hiking</span><span class="pf">Pekoe Trail, Horton Plains</span><span class="ar">↓</span></button>
+      <button data-go="x-rain"><span class="nm">Rainforest</span><span class="pf">Sinharaja</span><span class="ar">↓</span></button>
+    </div></aside><div class="xs">
+
+    <article class="xp" id="x-elephants">
+      <span class="lb">Yala road, on the way to Ella</span>
+      <h3>Elephant crossing</h3>
+      <p class="hk">On the road toward Yala, wild elephants sometimes stand right at the verge. Treat a sighting as a bonus, and see them wild, never on a chain.</p>
+      <div class="where"><span class="lb">Where</span><ul>
+        <li><b>Yala road</b><span>The crossing itself, inland on the way to Ella. One rider saw two here</span></li>
+        <li><b>Udawalawe</b><span>Park safari. A good bet for Dec–Mar</span></li>
+        <li><b>Minneriya and Kaudulla</b><span>Cultural Triangle, near Sigiriya</span></li>
+      </ul></div>
+      <div class="plan"><span class="lb">Plan</span><span>Dec–Mar: Udawalawe or the Yala road. May–Sep: the big Minneriya gathering, about 200 a day.</span></div>
+      <div class="know"><span class="lb">Good to know</span>Keep your distance, never feed or crowd them, and skip rides and bathing experiences. Sightings are never guaranteed.</div>
+    <div class="xmap"><svg viewBox="95 225 222 325" role="img" aria-label="Approximate locations on a schematic map of Sri Lanka"><polygon class="mland" points="58.9,29.5 97.5,25.6 125.8,62.0 158.0,88.0 173.4,98.4 200.5,153.0 226.2,189.4 241.7,218.0 267.4,270.0 286.7,299.9 297.0,354.5 303.4,410.4 276.4,465.0 241.7,504.0 212.1,507.9 164.4,527.4 143.8,533.9 123.3,527.4 96.2,519.6 67.9,465.0 49.9,402.6 46.0,367.5 42.2,322.0 31.9,259.6 42.2,205.0 55.0,140.0 61.5,94.5 74.3,55.5"/><circle class="mh" cx="182" cy="258" r="11"/><circle class="md" cx="182" cy="258" r="4.5"/><text class="mt" x="192" y="262" text-anchor="start">Minneriya</text><circle class="mh" cx="190" cy="450" r="11"/><circle class="md" cx="190" cy="450" r="4.5"/><text class="mt" x="200" y="454" text-anchor="start">Udawalawe</text><circle class="mh" cx="233.9" cy="487.1" r="11"/><circle class="md" cx="233.9" cy="487.1" r="4.5"/><text class="mt" x="243.9" y="491.1" text-anchor="start">Yala road</text></svg><p>Approximate locations</p></div>
+    </article>
+
+    <article class="xp" id="x-turtles">
+      <span class="lb">Hikkaduwa, Talpe and Mirissa</span>
+      <h3>Turtles</h3>
+      <p class="hk">Help out, don’t just watch.</p>
+      <div class="where"><span class="lb">Where</span><ul>
+        <li><b>BlueWave Sea Turtle Sanctuary</b><span>Hikkaduwa. Hands-on with eggs and hatchlings</span></li>
+        <li><b>Mirissa</b><span>Snorkel tours with wild turtles</span></li>
+        <li><b>Talpe</b><span>Dolphin and turtle boats</span></li>
+      </ul></div>
+      <div class="plan"><span class="lb">Plan</span><span>A couple of days if you help out: place eggs in the hatching area, see newborns, feed and clean the turtles.</span></div>
+      <div class="know"><span class="lb">Good to know</span>Choose places that rescue and release. Don’t touch or hold turtles in the sea.</div>
+    <div class="xmap"><svg viewBox="30 440 170 110" role="img" aria-label="Approximate locations on a schematic map of Sri Lanka"><polygon class="mland" points="58.9,29.5 97.5,25.6 125.8,62.0 158.0,88.0 173.4,98.4 200.5,153.0 226.2,189.4 241.7,218.0 267.4,270.0 286.7,299.9 297.0,354.5 303.4,410.4 276.4,465.0 241.7,504.0 212.1,507.9 164.4,527.4 143.8,533.9 123.3,527.4 96.2,519.6 67.9,465.0 49.9,402.6 46.0,367.5 42.2,322.0 31.9,259.6 42.2,205.0 55.0,140.0 61.5,94.5 74.3,55.5"/><circle class="mh" cx="66" cy="470" r="11"/><circle class="md" cx="66" cy="470" r="4.5"/><text class="mt" x="76" y="474" text-anchor="start">Hikkaduwa</text><circle class="mh" cx="86" cy="512" r="11"/><circle class="md" cx="86" cy="512" r="4.5"/><text class="mt" x="96" y="516" text-anchor="start">Talpe</text><circle class="mh" cx="127.1" cy="530" r="11"/><circle class="md" cx="127.1" cy="530" r="4.5"/><text class="mt" x="137.1" y="534" text-anchor="start">Mirissa</text></svg><p>Approximate locations</p></div>
+    </article>
+
+    <article class="xp" id="x-fireflies">
+      <span class="lb">After dark, Mirissa</span>
+      <h3>Fireflies</h3>
+      <p class="hk">Hundreds, sometimes just by the roadside.</p>
+      <div class="where"><span class="lb">Where</span><ul>
+        <li><b>Parrot Rock, Mirissa</b><span>After sunset. Seen here on many visits</span></li>
+        <li><b>Mirissa roadsides</b><span>After sunset, ask your host</span></li>
+        <li><b>Night river safaris</b><span>Ask your operator</span></li>
+        <li><b>Minneriya</b><span>Firefly tours, Cultural Triangle</span></li>
+      </ul></div>
+      <div class="plan"><span class="lb">Plan</span><span>Stay on after sunset. Damp evenings help.</span></div>
+      <div class="know"><span class="lb">Good to know</span>Switch off torches and phone lights, and don’t use flash. Bright light disrupts them. Numbers vary with season and weather, so a sighting is never promised.</div>
+    <div class="xmap"><svg viewBox="40 470 170 80" role="img" aria-label="Approximate locations on a schematic map of Sri Lanka"><polygon class="mland" points="58.9,29.5 97.5,25.6 125.8,62.0 158.0,88.0 173.4,98.4 200.5,153.0 226.2,189.4 241.7,218.0 267.4,270.0 286.7,299.9 297.0,354.5 303.4,410.4 276.4,465.0 241.7,504.0 212.1,507.9 164.4,527.4 143.8,533.9 123.3,527.4 96.2,519.6 67.9,465.0 49.9,402.6 46.0,367.5 42.2,322.0 31.9,259.6 42.2,205.0 55.0,140.0 61.5,94.5 74.3,55.5"/><circle class="mh" cx="127.1" cy="530" r="11"/><circle class="md" cx="127.1" cy="530" r="4.5"/><text class="mt" x="117.1" y="534" text-anchor="end">Parrot Rock</text></svg><p>Approximate locations</p></div>
+    </article>
+
+    <article class="xp" id="x-horses">
+      <span class="lb">Delft Island, built from coral</span>
+      <h3>Wild horses</h3>
+      <p class="hk">An island of coral-stone walls and wild horses.</p>
+      <div class="where"><span class="lb">Where</span><ul>
+        <li><b>Delft (Neduntheevu)</b><span>Local boat from the Jaffna side. Sleep in a small hut</span></li>
+      </ul></div>
+      <div class="plan"><span class="lb">Plan</span><span>Apr–Sep. The north is wet around Nov–Feb.</span></div>
+      <div class="know"><span class="lb">Look for</span>Wild horses, coral-stone walls, old fort ruins, baobab and banyan trees, and a shore strewn with shells and coral.</div>
+    <div class="xmap"><svg viewBox="0 10 150 100" role="img" aria-label="Approximate locations on a schematic map of Sri Lanka"><polygon class="mland" points="58.9,29.5 97.5,25.6 125.8,62.0 158.0,88.0 173.4,98.4 200.5,153.0 226.2,189.4 241.7,218.0 267.4,270.0 286.7,299.9 297.0,354.5 303.4,410.4 276.4,465.0 241.7,504.0 212.1,507.9 164.4,527.4 143.8,533.9 123.3,527.4 96.2,519.6 67.9,465.0 49.9,402.6 46.0,367.5 42.2,322.0 31.9,259.6 42.2,205.0 55.0,140.0 61.5,94.5 74.3,55.5"/><circle class="mh" cx="28" cy="65.9" r="11"/><circle class="md" cx="28" cy="65.9" r="4.5"/><text class="mt" x="38" y="69.9" text-anchor="start">Delft Island</text><circle class="mh" cx="69.2" cy="47.7" r="11"/><circle class="md" cx="69.2" cy="47.7" r="4.5"/><text class="mt" x="79.2" y="51.7" text-anchor="start">Jaffna</text></svg><p>Approximate locations</p></div>
+    </article>
+
+    <article class="xp" id="x-hiking">
+      <span class="lb">Camp and walk for days</span>
+      <h3>Multi-day hiking</h3>
+      <p class="hk">Walk the hill country, and sleep out.</p>
+      <div class="where"><span class="lb">Where</span><ul>
+        <li><b>Pekoe Trail</b><span>About 300 km in 22 stages, from near Kandy toward Nuwara Eliya</span></li>
+        <li><b>Knuckles Range</b><span>Guide mandatory. Two-day camping treks from Kandy</span></li>
+        <li><b>Horton Plains</b><span>World’s End loop, about 9.5 km, roughly 3 h. No guide needed</span></li>
+      </ul></div>
+      <div class="plan"><span class="lb">Plan</span><span>Hills are best Dec–Mar. Book through a guide or agency.</span></div>
+      <div class="know"><span class="lb">Good to know</span>Pekoe Trail stage 16, Demodara to Ella, is a short and popular one. Horton Plains has no public transport, so arrange a drop-off. Camping inside the park is offered on guided Pekoe Trail trips. Camping rules and permits vary.</div>
+    <div class="xmap"><svg viewBox="100 250 217 200" role="img" aria-label="Approximate locations on a schematic map of Sri Lanka"><polygon class="mland" points="58.9,29.5 97.5,25.6 125.8,62.0 158.0,88.0 173.4,98.4 200.5,153.0 226.2,189.4 241.7,218.0 267.4,270.0 286.7,299.9 297.0,354.5 303.4,410.4 276.4,465.0 241.7,504.0 212.1,507.9 164.4,527.4 143.8,533.9 123.3,527.4 96.2,519.6 67.9,465.0 49.9,402.6 46.0,367.5 42.2,322.0 31.9,259.6 42.2,205.0 55.0,140.0 61.5,94.5 74.3,55.5"/><circle class="mh" cx="190" cy="300" r="11"/><circle class="md" cx="190" cy="300" r="4.5"/><text class="mt" x="200" y="304" text-anchor="start">Knuckles</text><circle class="mh" cx="155" cy="345" r="11"/><circle class="md" cx="155" cy="345" r="4.5"/><text class="mt" x="165" y="349" text-anchor="start">Pekoe Trail</text><circle class="mh" cx="180" cy="420" r="11"/><circle class="md" cx="180" cy="420" r="4.5"/><text class="mt" x="190" y="424" text-anchor="start">Horton Plains</text></svg><p>Approximate locations</p></div>
+    </article>
+
+    <article class="xp" id="x-rain">
+      <span class="lb">Sinharaja, a UNESCO site</span>
+      <h3>Rainforest</h3>
+      <p class="hk">The last big stretch of undisturbed rainforest.</p>
+      <div class="where"><span class="lb">Where</span><ul>
+        <li><b>Sinharaja Forest Reserve</b><span>About 150 km (3–4 h) from Colombo. Guide needed</span></li>
+      </ul></div>
+      <div class="plan"><span class="lb">Plan</span><span>Bird waves peak around Aug–Sep. Reached from the south coast or on the way inland.</span></div>
+      <div class="know"><span class="lb">Good to know</span>Endemic birds (all 20 rainforest endemics live here), lizards and waterfalls. It is the wettest part of the island, so expect showers and leeches. Mar–Apr and Oct–Nov bring moderate rain.</div>
+    <div class="xmap"><svg viewBox="40 400 200 150" role="img" aria-label="Approximate locations on a schematic map of Sri Lanka"><polygon class="mland" points="58.9,29.5 97.5,25.6 125.8,62.0 158.0,88.0 173.4,98.4 200.5,153.0 226.2,189.4 241.7,218.0 267.4,270.0 286.7,299.9 297.0,354.5 303.4,410.4 276.4,465.0 241.7,504.0 212.1,507.9 164.4,527.4 143.8,533.9 123.3,527.4 96.2,519.6 67.9,465.0 49.9,402.6 46.0,367.5 42.2,322.0 31.9,259.6 42.2,205.0 55.0,140.0 61.5,94.5 74.3,55.5"/><circle class="mh" cx="118" cy="470" r="11"/><circle class="md" cx="118" cy="470" r="4.5"/><text class="mt" x="128" y="474" text-anchor="start">Sinharaja</text></svg><p>Approximate locations</p></div>
+    </article>
+    </div></div>
+  </section>
+
+  <!-- SEASONS -->
+  <section class="tp" id="seasons">
+    <h2 class="t">When to go</h2>
+    <p class="intro">Two monsoons split the island, so the right month depends on where you’re going. Dec–Mar suits the south coast and the hills.</p>
+    <div class="scroll"><table class="hm">
+      <tr><th></th><td>J</td><td>F</td><td>M</td><td>A</td><td>M</td><td>J</td><td>J</td><td>A</td><td>S</td><td>O</td><td>N</td><td>D</td></tr>
+      <tr><th>South coast</th><td class="b"></td><td class="b"></td><td class="b"></td><td class="o"></td><td class="w"></td><td class="w"></td><td class="w"></td><td class="w"></td><td class="w"></td><td class="o"></td><td class="o"></td><td class="b"></td></tr>
+      <tr><th>Hill country</th><td class="b"></td><td class="b"></td><td class="b"></td><td class="o"></td><td class="w"></td><td class="w"></td><td class="w"></td><td class="w"></td><td class="o"></td><td class="o"></td><td class="o"></td><td class="b"></td></tr>
+      <tr><th>Sigiriya</th><td class="b"></td><td class="b"></td><td class="o"></td><td class="b"></td><td class="o"></td><td class="o"></td><td class="o"></td><td class="o"></td><td class="b"></td><td class="b"></td><td class="w"></td><td class="o"></td></tr>
+      <tr><th>Jaffna &amp; north</th><td class="w"></td><td class="w"></td><td class="o"></td><td class="b"></td><td class="b"></td><td class="b"></td><td class="b"></td><td class="b"></td><td class="b"></td><td class="o"></td><td class="w"></td><td class="w"></td></tr>
+      <tr><th>Whales, Mirissa</th><td class="b"></td><td class="b"></td><td class="b"></td><td class="b"></td><td class="w"></td><td class="w"></td><td class="w"></td><td class="w"></td><td class="w"></td><td class="w"></td><td class="o"></td><td class="b"></td></tr>
+    </table></div>
+    <div class="lgd"><span><i style="background:var(--acc)"></i>Best</span><span><i style="background:var(--acc-mid)"></i>Mixed or shoulder</span><span><i style="background:var(--s1);border:1px solid var(--line)"></i>Wet or off-season</span></div>
+    <div class="call"><h3>Travelling Dec–Mar?</h3><p>South coast and hills are at their best, and so are the whale boats from Mirissa. It’s also high season: busier and pricier, and Christmas needs booking ahead.</p><p>The north (Jaffna, Delft) is wet around Nov–Feb. Either end in Colombo after Sigiriya, or save the north for Apr–Sep.</p></div>
+    <div class="call"><h3>November and April</h3><p>Nov is unsettled between monsoons, though whale season has started. By April the south shows signs of the rain, but whales are still around.</p></div>
+    <div class="call"><h3>The east coast</h3><p>Not covered in this guide. It runs on its own season, so it will get a separate guide.</p></div>
+    <p class="fine">A rough guide from travel sources. Weather shifts year to year, so check closer to your dates.</p>
+  </section>
+
+  <!-- TRANSPORT -->
+  <section class="tp" id="transport">
+    <h2 class="t">Getting around</h2>
+    <p class="intro">Scooter where freedom matters, trains where the scenery matters, buses to save money, tuk-tuks for short transfers.</p>
+    <div class="card tr"><div><h3>Scooter</h3><span class="tag">Freedom</span></div><p><span class="lb">Best for</span>Beaches, villages, viewpoints, no timetable. Best on the south coast.</p><p><span class="lb">Watch out</span>Long rides tire you. Weather, traffic, luggage, licence.</p></div>
+    <div class="card tr"><div><h3>Train</h3><span class="tag">Scenery</span></div><p><span class="lb">Best for</span>Most comfortable way to see the hills.</p><p><span class="lb">Watch out</span>Reserved seats sell out. Delays break connections.</p></div>
+    <div class="card tr"><div><h3>Bus</h3><span class="tag">Budget</span></div><p><span class="lb">Best for</span>Cheap, frequent on popular intercity routes.</p><p><span class="lb">Watch out</span>Crowded, hot, slow with big luggage.</p></div>
+    <div class="card tr"><div><h3>Tuk-tuk</h3><span class="tag">Short hops</span></div><p><span class="lb">Best for</span>Stations, short rides, places with no bus.</p><p><span class="lb">Watch out</span>Pricey for long, touristy routes. Agree the fare or check the app.</p></div>
+    <div class="card tr"><div><h3>Car</h3><span class="tag">Comfort</span></div><p><span class="lb">Best for</span>Long transfers and many stops.</p><p><span class="lb">Watch out</span>Most expensive.</p></div>
+    <h3 class="sm">Train tickets</h3>
+    <div class="card"><table class="tt"><tr><th>Reserved</th><th>Unreserved</th></tr><tr><td>Book ahead</td><td>More flexible</td></tr><tr><td>Guaranteed seat on that service</td><td>No guaranteed seat</td></tr><tr><td>Popular routes sell out</td><td>Can be extremely crowded</td></tr><tr><td>Better for long journeys</td><td>Be ready to stand</td></tr></table></div>
+  </section>
+
+  <!-- PLAN -->
+  <section class="tp" id="plan">
+    <h2 class="t">Before you go</h2>
+    <div class="grid">
+      <div class="card"><h3>Book early</h3><ul><li>Reserved train seats on popular routes</li><li>Whale-watching boats</li><li>Everything around Christmas</li><li>Ferry: check dates, fares and baggage rules</li></ul></div>
+      <div class="card"><h3>Scooter</h3><ul><li>Check current licence rules, carry your documents</li><li>Helmet, every ride</li><li>Keep it for the south coast and short hops</li><li>Plan around weather, traffic and luggage</li></ul></div>
+      <div class="card"><h3>Long days</h3><ul><li>Nuwara Eliya to Sigiriya</li><li>Sigiriya to Jaffna</li><li>Start early, keep a spare day in Jaffna</li></ul></div>
+      <div class="card"><h3>Eat this</h3><ul><li>Veg kothu</li><li>Hoppers with dal or curry</li><li>Veg, cheese or chocolate rotis</li><li>Coconut pancakes</li><li>Mango curry (a favourite)</li></ul></div>
+    </div>
+  </section>
+
+  </main>
+  </div>
+</div>
+
 <script>
-var T=["route","unusual","seasons","transport","plan"],bs=document.querySelectorAll(".tabs button");
-function show(id){if(T.indexOf(id)<0)id="route";document.querySelectorAll(".tp").forEach(function(s){s.classList.toggle("on",s.id===id)});bs.forEach(function(b){b.setAttribute("aria-selected",b.dataset.t===id)});var tb=document.querySelector(".tabs").offsetTop;if(window.scrollY>tb)window.scrollTo(0,tb)}
+var V=["home","route","unusual","seasons","transport","plan"],
+    bs=document.querySelectorAll(".tabs button"),
+    home=document.getElementById("home"),guide=document.getElementById("guide");
+function show(id){
+  if(V.indexOf(id)<0)id="home";
+  var g=id!=="home";
+  home.hidden=g;guide.hidden=!g;
+  if(!g){window.scrollTo(0,0);return}
+  document.querySelectorAll(".tp").forEach(function(s){s.classList.toggle("on",s.id===id)});
+  bs.forEach(function(b){b.setAttribute("aria-selected",b.dataset.t===id?"true":"false")});
+  var tb=document.querySelector(".tabs").offsetTop;
+  if(window.scrollY>tb||window.scrollY===0&&false)window.scrollTo(0,tb);
+}
 bs.forEach(function(b){b.onclick=function(){location.hash=b.dataset.t}});
-window.addEventListener("hashchange",function(){show(location.hash.slice(1))});show(location.hash.slice(1));
-</script></body></html>
+document.querySelectorAll("[data-go]").forEach(function(b){b.onclick=function(){
+  var el=document.getElementById(b.dataset.go);
+  if(el)el.scrollIntoView({behavior:"smooth",block:"start"});
+}});
+window.addEventListener("hashchange",function(){show(location.hash.slice(1))});
+show(location.hash.slice(1));
+(function(){var r=document.documentElement,k="road-notes-theme";
+function set(t,save){r.setAttribute("data-theme",t);document.querySelectorAll("[data-th]").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.th===t?"true":"false")});var m=document.querySelector("meta[name=theme-color]");if(m)m.content=t==="dark"?"#000000":"#f5f5f7";if(save){try{localStorage.setItem(k,t)}catch(e){}}}
+var s=null;try{s=localStorage.getItem(k)}catch(e){}
+set(s==="light"?"light":"dark",false);
+document.querySelectorAll("[data-th]").forEach(function(b){b.onclick=function(){set(b.dataset.th,true)}});
+})();
+
+(function(){var bs=document.querySelectorAll(".idx button"),m={};bs.forEach(function(b){m[b.dataset.go]=b});
+if(!("IntersectionObserver" in window))return;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){bs.forEach(function(b){b.classList.remove("on")});m[e.target.id].classList.add("on")}})},{rootMargin:"-30% 0px -60% 0px"});
+document.querySelectorAll(".xp").forEach(function(x){io.observe(x)});})();
+</script>
+
+</body></html>
